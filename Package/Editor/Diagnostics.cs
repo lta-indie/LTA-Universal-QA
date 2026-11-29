@@ -38,39 +38,76 @@ namespace LTA.UniversalQA
         public static ScanReport Project()
         {
             var result = new ScanReport { kind = "project" };
-            var folders = new[] { "Assets" };
-            var guids = AssetDatabase.FindAssets("t:Prefab", folders).Concat(AssetDatabase.FindAssets("t:Scene", folders)).Distinct();
-            foreach (var guid in guids)
+            foreach (var path in ProjectAssets())
             {
-                var path = AssetDatabase.GUIDToAssetPath(guid);
-                result.assets++;
-                try
-                {
-                    if (path.EndsWith(".unity", StringComparison.OrdinalIgnoreCase))
-                        result.findings.AddRange(Scene(path).findings);
-                    else if (AssetDatabase.LoadAssetAtPath<GameObject>(path) is GameObject prefab)
-                        Inspect(prefab, path, result.findings);
-                    else
-                        result.findings.Add(new Finding("UNREADABLE_ASSET", path, "AssetDatabase returned no object.", FindingTarget.ForAsset(path)));
-                }
-                catch (Exception error)
-                {
-                    result.findings.Add(new Finding("SCAN_ERROR", path, error.Message, FindingTarget.ForAsset(path)));
-                }
+                var scan = Asset(path);
+                result.assets += scan.assets;
+                result.findings.AddRange(scan.findings);
             }
             return result;
+        }
+
+        internal static string[] ProjectAssets()
+        {
+            var folders = new[] { "Assets" };
+            return AssetDatabase.FindAssets("t:Prefab", folders).Concat(AssetDatabase.FindAssets("t:Scene", folders))
+                .Distinct().Select(AssetDatabase.GUIDToAssetPath).Where(path => !string.IsNullOrEmpty(path))
+                .OrderBy(path => path, StringComparer.Ordinal).ToArray();
+        }
+
+        internal static ScanReport Asset(string path)
+        {
+            var report = new ScanReport { kind = "asset", assets = 1 };
+            try { VisitAsset(path, root => Inspect(root, path, report.findings)); }
+            catch (System.IO.FileNotFoundException error)
+            { report.findings.Add(new Finding("UNREADABLE_ASSET", path, error.Message, FindingTarget.ForAsset(path))); }
+            catch (Exception error)
+            { report.findings.Add(new Finding("SCAN_ERROR", path, error.Message, FindingTarget.ForAsset(path))); }
+            return report;
         }
 
         public static ScanReport Scene(string path)
         {
             var report = new ScanReport { kind = "scene", assets = 1 };
+            VisitAsset(path, root => Inspect(root, path, report.findings));
+            return report;
+        }
+
+        internal static ScanReport AssetViewports(string path, DeviceViewport[] profiles)
+        {
+            var report = new ScanReport { kind = "simulated-editor-viewport" };
+            VisitAsset(path, root =>
+            {
+                foreach (var canvas in root.GetComponentsInChildren<Canvas>()
+                    .Where(canvas => canvas.isRootCanvas && canvas.isActiveAndEnabled))
+                foreach (var profile in profiles)
+                {
+                    var scan = Viewport((RectTransform)canvas.transform, profile);
+                    report.assets += scan.assets;
+                    foreach (var item in scan.findings)
+                        item.location = $"{path} / {profile.name} / {item.location}";
+                    report.findings.AddRange(scan.findings);
+                }
+            });
+            return report;
+        }
+
+        static void VisitAsset(string path, Action<GameObject> visit)
+        {
+            if (!path.EndsWith(".unity", StringComparison.OrdinalIgnoreCase))
+            {
+                var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+                if (!prefab) throw new System.IO.FileNotFoundException("AssetDatabase returned no prefab object.");
+                visit(prefab);
+                return;
+            }
             var scene = EditorSceneManager.OpenPreviewScene(path);
             try
             {
-                foreach (var root in scene.GetRootGameObjects()) Inspect(root, path, report.findings);
+                if (!scene.IsValid()) throw new InvalidOperationException("Unity could not open the preview scene.");
+                foreach (var root in scene.GetRootGameObjects()) visit(root);
             }
-            finally { EditorSceneManager.ClosePreviewScene(scene); }
-            return report;
+            finally { if (scene.IsValid()) EditorSceneManager.ClosePreviewScene(scene); }
         }
 
         public static void Inspect(GameObject root, string asset, List<Finding> findings)
@@ -97,7 +134,12 @@ namespace LTA.UniversalQA
                     if (component is TMP_Text tmp && !tmp.font)
                         Add("TMP_FONT_MISSING", "Text has no font assigned.");
                     if (component is Canvas) Add("CANVAS_DISCOVERED", "UI canvas");
-                    if (component is CanvasScaler) Add("UI_SCALER_DISCOVERED", "Canvas Scaler");
+                    if (component is CanvasScaler scaler)
+                    {
+                        Add("UI_SCALER_DISCOVERED", "Canvas Scaler");
+                        if (PrefabUiRepair.HasInvalidResolution(scaler))
+                            Add("UI_SCALER_INVALID_REFERENCE", $"Invalid Scale With Screen Size reference resolution {scaler.referenceResolution}.");
+                    }
                     if (component is ScrollRect) Add("SCROLL_VIEW_DISCOVERED", "uGUI scroll view");
                     if (component.GetType().FullName == "UnityEngine.UIElements.UIDocument")
                         Add("UI_DOCUMENT_DISCOVERED", "UI Toolkit document");

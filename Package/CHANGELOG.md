@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.2
+
+- Added the One-Click QA dashboard and per-project setup. Run full QA, static scans, or a selected uGUI viewport matrix from Unity.
+- Added scene, prefab, SDK, and native plugin discovery, module progress, checkpoints, cancellation, resume, and targeted retest.
+- Added issue review, approved prefab repair candidates, and JSON, Markdown, and verified NUnit report export.
+- Added the Game Adapter Wizard for configured PlayMode suites and local production checks for build inputs and artifact receipts.
+
+Validated on Windows with Unity 6000.3.21f1 using a clean QA project, Sandbox, and a copy of Mini Hero Adventure. Game-specific PlayMode and physical-device coverage require configured tests and evidence.
+
 ## 0.0.1-preview
 
 - Added the Unity Dashboard with asset and viewport scans, test history, cancellation, finding navigation and independent scan reports.

@@ -1,6 +1,8 @@
-# LTA Universal QA 0.0.1 Preview
+# LTA Universal QA 0.0.2
 
-Open Tools > LTA Universal QA > Dashboard.
+Open **Tools → LTA → Universal QA Framework** for setup, one-click scans and tests, issue review and report export. [One-Click QA Quick Start](Documentation~/one-click-quick-start.md)
+
+Open **Tools → LTA Universal QA → Dashboard** for individual diagnostic tools.
 
 - Project and hierarchy scanners report missing scripts, broken object references, missing TMP fonts, discovered canvases and asset-load failures. Scene scans use a preview scene.
 - Use **Select GameObject** or **Select asset** on a finding to locate its source in the Hierarchy, Prefab Mode or Project window. The Dashboard opens a closed scene additively when you select an object in it. Saved targets use Unity object IDs and asset GUIDs. Findings on unsaved objects can select them while they remain open. Viewport findings select the original object from the simulated layout.

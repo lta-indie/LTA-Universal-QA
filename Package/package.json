@@ -1,7 +1,7 @@
 {
   "name": "com.lta.universal-qa",
   "displayName": "LTA Universal QA",
-  "version": "0.0.1-preview",
+  "version": "0.0.2",
   "unity": "6000.3",
   "description": "Editor diagnostics, isolated QA runtime, and release checks for Unity projects.",
   "dependencies": {

@@ -1,6 +1,6 @@
 # LTA Universal QA
 
-LTA Universal QA is a Unity package for running QA checks and collecting reproducible evidence. The `0.0.1-preview` release is intended for isolated QA projects. `Package` contains the UPM package, `Sandbox` contains the Unity fixtures, and `Tools/Python` contains the optional CLI. [Preview release notes](Documentation/Releases/0.0.1-preview.md)
+LTA Universal QA is a Unity package for running QA checks and collecting reproducible evidence. Version `0.0.2` includes the One-Click QA workflow for isolated QA projects. `Package` contains the UPM package, `Sandbox` contains the Unity fixtures, and `Tools/Python` contains the optional CLI. [0.0.2 release notes](Documentation/Releases/0.0.2.md)
 
 ## Install in Unity
 
@@ -8,11 +8,13 @@ The Phase 16–22 reports and workflow cover the device registry, optional input
 
 Open `Sandbox` in Unity 6000.3.21f1 to load the local package automatically. Open **Tools > LTA Universal QA > Dashboard**. To use another QA project from a local checkout, choose **Add package from disk** and select `Package/package.json`.
 
-To install the pinned preview, choose **Add package from Git URL** in Unity Package Manager and paste the following URL.
+To install version `0.0.2`, choose **Add package from Git URL** in Unity Package Manager and paste the following URL.
 
 ~~~text
-https://github.com/lta-indie/LTA-Universal-QA.git?path=/Package#v0.0.1-preview
+https://github.com/lta-indie/LTA-Universal-QA.git?path=/Package#v0.0.2
 ~~~
+
+Open **Tools → LTA → Universal QA Framework** for the One-Click QA workflow. Initialize the project, then use **Run Full QA**, **Scan Only**, or **Test Selected Devices**. [One-Click QA Quick Start](Package/Documentation~/one-click-quick-start.md)
 
 The Dashboard runs Unity scanners, viewport simulations, tests and release isolation checks without Python. The Sandbox has a scene and prefab named `LayoutDefects` with deliberate overlap and overflow to check the scanner. [Package guide](Package/README.md) · [Unity Git dependencies](https://docs.unity3d.com/Manual/upm-git.html)
 

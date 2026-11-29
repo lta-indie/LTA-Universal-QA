@@ -8,7 +8,7 @@ namespace LTA.UniversalQA
     [Serializable]
     internal sealed class ActiveTestRun
     {
-        public string guid, mode, category, startedAt, cancelRequestedAt;
+        public string guid, mode, category, startedAt, cancelRequestedAt, workflowCaseId;
         internal bool CancelRequested => !string.IsNullOrEmpty(cancelRequestedAt);
         internal float Progress { get; set; }
         internal string Stage { get; set; }
@@ -17,6 +17,9 @@ namespace LTA.UniversalQA
 
     internal sealed class TestRunnerProgress
     {
+        internal static readonly Func<bool> IsRunActive = (Func<bool>)typeof(TestRunnerApi)
+            .GetMethod("IsRunActive", BindingFlags.Static | BindingFlags.NonPublic)?.CreateDelegate(typeof(Func<bool>));
+
         readonly FieldInfo runGuid, hasFinished, progress, currentStage, currentStep;
         readonly Action<string, bool, float, string, string> notify;
 

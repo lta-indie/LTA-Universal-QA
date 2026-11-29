@@ -10,12 +10,10 @@ namespace LTA.UniversalQA
 {
     public sealed class Dashboard : EditorWindow
     {
-        const string CatalogPath = "Packages/com.lta.universal-qa/DeviceProfiles/viewports.json";
         const string ApplePath = "Packages/com.lta.universal-qa/DeviceProfiles/apple-devices.json";
         const int FindingsPerPage = 50;
         static readonly string[] TestStatuses = { "All", "PASS", "FAIL", "INCOMPLETE", "NOT_RUN", "BLOCKED", "CANCELLED" };
         static readonly string[] TestModes = { "All", "EditMode", "PlayMode", "Unknown" };
-        [Serializable] sealed class Catalog { public DeviceViewport[] profiles; }
         [Serializable] sealed class AppleCatalog { public AppleDevice[] devices; }
         [Serializable] sealed class AppleDevice { public string name, family; public string[] identifiers; }
         DeviceViewport[] profiles = Array.Empty<DeviceViewport>();
@@ -44,10 +42,24 @@ namespace LTA.UniversalQA
         [MenuItem("Tools/LTA Universal QA/Dashboard")]
         public static void Open() => GetWindow<Dashboard>("LTA Universal QA");
 
+        internal static void ReviewWorkflow(ScanReport results)
+        {
+            var window = GetWindow<Dashboard>("LTA Universal QA");
+            window.report = results;
+            window.findingCodes = FindingFilter.Codes(results.findings);
+            window.findingCode = "";
+            window.findingQuery = "";
+            window.findingSeverity = FindingSeverity.All;
+            window.findingPage = 0;
+            window.scanSaveError = null;
+            window.RefreshFindings();
+            window.scroll.y = 100000;
+            window.Repaint();
+        }
+
         void OnEnable()
         {
-            var data = AssetDatabase.LoadAssetAtPath<TextAsset>(CatalogPath);
-            if (data) profiles = JsonUtility.FromJson<Catalog>(data.text).profiles;
+            profiles = QaWorkflowPlan.Profiles();
             var hardware = AssetDatabase.LoadAssetAtPath<TextAsset>(ApplePath);
             if (hardware) apple = JsonUtility.FromJson<AppleCatalog>(hardware.text).devices;
             TestBridge.HistoryChanged += RefreshTestHistory;
@@ -64,6 +76,7 @@ namespace LTA.UniversalQA
         void OnGUI()
         {
             scroll = EditorGUILayout.BeginScrollView(scroll);
+            if (GUILayout.Button("Open One-Click QA Workflow")) QaWorkflowWindow.Open();
             EditorGUILayout.LabelField("Project and assets", EditorStyles.boldLabel);
             if (GUILayout.Button("Scan scenes and prefabs")) Execute("Scan scenes and prefabs", Diagnostics.Project);
             if (GUILayout.Button("Audit Ads SDK inventory")) Execute("Audit Ads SDK inventory", SdkInventory.Ads);
@@ -234,7 +247,8 @@ namespace LTA.UniversalQA
                 EditorGUILayout.HelpBox("Some assets could not be scanned. Check the error findings.", MessageType.Warning);
             if (!string.IsNullOrEmpty(scanSaveError))
                 EditorGUILayout.HelpBox(scanSaveError, MessageType.Warning);
-            RevealEvidence("Reveal scan JSON", ScanRun.ArchivePath(TestBridge.Output, report.runId));
+            if (!string.IsNullOrEmpty(report.runId))
+                RevealEvidence("Reveal scan JSON", ScanRun.ArchivePath(TestBridge.Output, report.runId));
             if (report.findings.Count == 0)
             {
                 if (report.executionStatus != "BLOCKED") EditorGUILayout.LabelField("No findings in this report.");

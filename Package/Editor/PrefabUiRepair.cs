@@ -27,15 +27,13 @@ namespace LTA.UniversalQA
 
     internal static class PrefabUiRepair
     {
-        [Serializable] sealed class Catalog { public DeviceViewport[] profiles; }
-
         internal static UiRepairProposal Propose(GameObject prefab, Vector2 resolution)
         {
             var path = AssetDatabase.GetAssetPath(prefab);
             if (!IsProjectPrefab(path) || AssetDatabase.LoadAssetAtPath<GameObject>(path) != prefab)
                 throw new ArgumentException("Choose the root of a prefab under Assets.");
             var scaler = prefab.GetComponent<CanvasScaler>();
-            if (!scaler || scaler.uiScaleMode != CanvasScaler.ScaleMode.ScaleWithScreenSize || Positive(scaler.referenceResolution))
+            if (!HasInvalidResolution(scaler))
                 throw new InvalidOperationException("The prefab needs a Scale With Screen Size Canvas Scaler with an invalid reference resolution.");
             if (!Positive(resolution)) throw new ArgumentException("Enter a positive and finite reference resolution.");
             return new UiRepairProposal { source = path, sourceSha256 = Hash(path), before = scaler.referenceResolution, after = resolution };
@@ -54,9 +52,8 @@ namespace LTA.UniversalQA
             if (checkedProposal.before != proposal.before || checkedProposal.sourceSha256 != proposal.sourceSha256)
                 throw new InvalidOperationException("The proposal no longer matches the source prefab.");
 
-            var catalog = AssetDatabase.LoadAssetAtPath<TextAsset>("Packages/com.lta.universal-qa/DeviceProfiles/viewports.json");
-            var profiles = catalog ? JsonUtility.FromJson<Catalog>(catalog.text)?.profiles : null;
-            if (profiles == null || profiles.Length == 0) throw new InvalidOperationException("No viewport profiles are available for validation.");
+            var profiles = QaWorkflowPlan.Profiles();
+            if (profiles.Length == 0) throw new InvalidOperationException("No viewport profiles are available for validation.");
 
             Directory.CreateDirectory(evidence);
             File.Copy(proposal.source, Path.Combine(evidence, "before.prefab"));
@@ -113,6 +110,9 @@ namespace LTA.UniversalQA
 
         static bool Positive(Vector2 value) => value.x > 0 && value.y > 0 && !float.IsInfinity(value.x) && !float.IsInfinity(value.y);
 
+        internal static bool HasInvalidResolution(CanvasScaler scaler) => scaler &&
+            scaler.uiScaleMode == CanvasScaler.ScaleMode.ScaleWithScreenSize && !Positive(scaler.referenceResolution);
+
         static string Hash(string path)
         {
             using var stream = File.OpenRead(path);
@@ -123,17 +123,38 @@ namespace LTA.UniversalQA
 
     internal sealed class UiRepairWindow : EditorWindow
     {
-        GameObject prefab;
-        Vector2 resolution;
-        UiRepairProposal proposal;
+        [SerializeField] GameObject prefab;
+        [SerializeField] Vector2 resolution;
+        [SerializeField] UiRepairProposal proposal;
         string notice, output;
 
-        internal static void Open() => GetWindow<UiRepairWindow>("UI Repair Preview");
+        internal static void Open() => Open(null);
+
+        internal static void Open(GameObject suggested)
+        {
+            var window = GetWindow<UiRepairWindow>("UI Repair Preview");
+            if (!window.prefab && suggested) window.prefab = suggested;
+        }
+
+        internal static void ApplyReviewed()
+        {
+            var window = GetWindow<UiRepairWindow>("UI Repair Preview");
+            if (window.proposal == null)
+            {
+                window.notice = "Preview a specific prefab and reference resolution first.";
+                return;
+            }
+            window.Apply();
+        }
 
         void OnGUI()
         {
-            prefab = (GameObject)EditorGUILayout.ObjectField("Prefab", prefab, typeof(GameObject), false);
-            resolution = EditorGUILayout.Vector2Field("Reference resolution", resolution);
+            using (var changes = new EditorGUI.ChangeCheckScope())
+            {
+                prefab = (GameObject)EditorGUILayout.ObjectField("Prefab", prefab, typeof(GameObject), false);
+                resolution = EditorGUILayout.Vector2Field("Reference resolution", resolution);
+                if (changes.changed) proposal = null;
+            }
             if (GUILayout.Button("Preview resolution fix"))
             {
                 proposal = null;
@@ -143,21 +164,26 @@ namespace LTA.UniversalQA
             {
                 EditorGUILayout.LabelField(proposal.source, EditorStyles.wordWrappedLabel);
                 EditorGUILayout.LabelField($"Reference resolution {proposal.before} → {proposal.after}", EditorStyles.wordWrappedLabel);
-                if (GUILayout.Button("Create approved prefab candidate"))
-                {
-                    var candidate = EditorUtility.SaveFilePanelInProject("Save a separate repair candidate", "Repair Candidate", "prefab",
-                        "Choose a new prefab path for the approved resolution change.");
-                    if (!string.IsNullOrEmpty(candidate)) Try(() =>
-                    {
-                        output = Path.GetFullPath(Path.Combine(TestBridge.Output, "ui-repairs", Guid.NewGuid().ToString("N")));
-                        var result = PrefabUiRepair.CreateCandidate(proposal, candidate, output);
-                        notice = string.IsNullOrEmpty(result.error) ? result.status : result.status + " · " + result.error;
-                    });
-                }
+                if (GUILayout.Button("Create approved prefab candidate")) Apply();
             }
             if (!string.IsNullOrEmpty(notice)) EditorGUILayout.HelpBox(notice, MessageType.Info);
             if (!string.IsNullOrEmpty(output) && Directory.Exists(output) && GUILayout.Button("Reveal repair evidence"))
                 EditorUtility.RevealInFinder(output);
+        }
+
+        void Apply()
+        {
+            var candidate = EditorUtility.SaveFilePanelInProject("Save a separate repair candidate", "Repair Candidate", "prefab",
+                "Choose a new prefab path for the approved resolution change.");
+            if (string.IsNullOrEmpty(candidate)) return;
+            Try(() =>
+            {
+                output = Path.GetFullPath(Path.Combine(TestBridge.Output, "ui-repairs", Guid.NewGuid().ToString("N")));
+                var result = PrefabUiRepair.CreateCandidate(proposal, candidate, output);
+                QaWorkflow.RecordRepair(result);
+                notice = string.IsNullOrEmpty(result.error) ? result.status : result.status + " · " + result.error;
+                if (result.status == "CANDIDATE_FOR_REVIEW") Selection.activeObject = AssetDatabase.LoadMainAssetAtPath(candidate);
+            });
         }
 
         void Try(Action action)

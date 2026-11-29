@@ -57,11 +57,13 @@ namespace LTA.UniversalQA
         [Test]
         public void TmpWithNoFontProducesFinding()
         {
-            var gameObject = new GameObject("Text", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+            var gameObject = new GameObject("Text", typeof(RectTransform), typeof(CanvasRenderer));
+            gameObject.SetActive(false);
             try
             {
                 var findings = new List<Finding>();
-                gameObject.GetComponent<TMP_Text>().font = null;
+                var text = gameObject.AddComponent<TextMeshProUGUI>();
+                Assert.That(text.font, Is.Null, "Keep the fixture inactive so TMP leaves the project's default font unassigned.");
                 Diagnostics.Inspect(gameObject, "fixture", findings);
                 Assert.That(findings.Any(f => f.code == "TMP_FONT_MISSING"));
             }

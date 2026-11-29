@@ -20,10 +20,11 @@ namespace LTA.UniversalQA
         public string unityVersion, hostOs, buildTarget, sourceRevision;
         public string evidenceKind = "unity-editor";
         public string resultsSha256;
-        public string frameworkRunId, category, cancelRequestedAt;
+        public string frameworkRunId, category, cancelRequestedAt, workflowCaseId;
         public int passed, failed, skipped, inconclusive;
         public double durationSeconds;
         public List<string> failures = new();
+        public List<string> failedTestNames = new();
     }
 
     internal static class TestRunHistory
