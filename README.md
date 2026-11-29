@@ -1,17 +1,17 @@
 # LTA Universal QA
 
-Unity-native QA with an optional external orchestration toolkit. The UPM package lives in Package, the isolated Unity project lives in Sandbox, and the existing Python toolkit lives in Tools/Python.
+LTA Universal QA is a Unity package for running QA checks and collecting reproducible evidence. The `0.0.1-preview` release is intended for isolated QA projects. `Package` contains the UPM package, `Sandbox` contains the Unity fixtures, and `Tools/Python` contains the optional CLI. [Preview release notes](Documentation/Releases/0.0.1-preview.md)
 
 ## Install in Unity
 
 The Phase 16–22 reports and workflow cover the device registry, optional input adapter, SDK audit, approved repair candidates, emulator telemetry and release evidence. [Workflow](Documentation/PHASE_16_22_WORKFLOW.md) · [Readiness report](Reports/FINAL_PRODUCTION_READINESS_REPORT.md)
 
-Open Sandbox in Unity 6000.3.21f1 to load the local package automatically. Open Tools > LTA Universal QA > Dashboard. To use another QA project from a local checkout, choose Add package from disk and select Package/package.json.
+Open `Sandbox` in Unity 6000.3.21f1 to load the local package automatically. Open **Tools > LTA Universal QA > Dashboard**. To use another QA project from a local checkout, choose **Add package from disk** and select `Package/package.json`.
 
-After the package is committed and pushed, use Add package from Git URL with:
+To install the pinned preview, choose **Add package from Git URL** in Unity Package Manager and paste the following URL.
 
 ~~~text
-https://github.com/lta-indie/LTA-Universal-QA.git?path=/Package#main
+https://github.com/lta-indie/LTA-Universal-QA.git?path=/Package#v0.0.1-preview
 ~~~
 
 The Dashboard runs Unity scanners, viewport simulations, tests and release isolation checks without Python. The Sandbox has a scene and prefab named `LayoutDefects` with deliberate overlap and overflow to check the scanner. [Package guide](Package/README.md) · [Unity Git dependencies](https://docs.unity3d.com/Manual/upm-git.html)
