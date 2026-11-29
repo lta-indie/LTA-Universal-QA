@@ -1,0 +1,5 @@
+# Input compatibility
+
+`QaInputTracker` separates connected, active, preferred and gameplay-locked input. The Sandbox exercised connection without activity, small mouse motion and stick drift, hybrid activity and a gameplay lock. A real uGUI `Selectable` graph had a reachable exit until its target was disabled. Common HUD controls stayed ineligible for hiding. An input-specific control needed an alternative binding for every active method. [Phase 17 Unity results](../out/phase17/verified-check/report.json)
+
+`QaLegacyInput` is enabled only for projects with the Legacy Input Manager. The optional sample compiled with Input System 1.20.1. Unity's `InputTestFixture` supplied a simulated gamepad and confirmed that only a button press changed the tracked active input. Project-declared screens, mappings and multiplayer matchmaking rules require integration with the specific game. Coverage for XR actions, remote controls, touch hardware and the full screen checklist remains `NOT_VERIFIED`. [Input System proof](../out/phase17/input-system-control/official-fixture/results.xml) · [Unity input options](https://docs.unity.com/en-us/engine/6000.3/manual/input)

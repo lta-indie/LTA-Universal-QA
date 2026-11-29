@@ -1,0 +1,1 @@
+{"name":"LTA.UniversalQA.Editor","rootNamespace":"LTA.UniversalQA","includePlatforms":["Editor"],"references":["UnityEngine.UI","Unity.TextMeshPro","UnityEditor.TestRunner"]}

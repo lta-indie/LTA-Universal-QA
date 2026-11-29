@@ -1,0 +1,81 @@
+name: LTA QA Sandbox
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-sandbox:
+    if: github.ref_protected
+    runs-on: [self-hosted, Windows, lta-unity]
+    timeout-minutes: 90
+    env:
+      LTA_UNITY_EDITOR: ${{ vars.LTA_UNITY_EDITOR }}
+      LTA_QA_OUTPUT: out/ci/${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify Unity Sandbox
+        shell: powershell
+        run: ./Tools/CI/Invoke-Sandbox.ps1 -Output $env:LTA_QA_OUTPUT
+      - name: Upload test evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lta-qa-sandbox
+          if-no-files-found: ignore
+          path: |
+            ${{ env.LTA_QA_OUTPUT }}/report.json
+            ${{ env.LTA_QA_OUTPUT }}/junit.xml
+            ${{ env.LTA_QA_OUTPUT }}/source-manifest.json
+            ${{ env.LTA_QA_OUTPUT }}/*/results.xml
+            ${{ env.LTA_QA_OUTPUT }}/playmode-d3d11/visual/
+  android-artifact:
+    if: github.ref_protected && vars.LTA_ANDROID_ARTIFACT != ''
+    runs-on: [self-hosted, Windows, lta-unity]
+    env:
+      LTA_ANDROID_ARTIFACT: ${{ vars.LTA_ANDROID_ARTIFACT }}
+      LTA_ANDROID_SDK: ${{ vars.LTA_ANDROID_SDK }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Inspect Android candidate
+        shell: powershell
+        working-directory: Tools/Python
+        run: |
+          if (-not (Test-Path -LiteralPath $env:LTA_ANDROID_ARTIFACT -PathType Leaf)) { exit 2 }
+          py -3.11 -B -m qa native-audit $env:LTA_ANDROID_ARTIFACT --sdk $env:LTA_ANDROID_SDK --require-abi arm64-v8a --out ../../out/ci-native/android.json
+          exit $LASTEXITCODE
+      - name: Upload Android audit
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: android-native-audit
+          path: out/ci-native/android.json
+          if-no-files-found: ignore
+  apple-artifact:
+    if: github.ref_protected && vars.LTA_APPLE_ARTIFACT != ''
+    runs-on: [self-hosted, macOS, lta-unity]
+    env:
+      LTA_APPLE_ARTIFACT: ${{ vars.LTA_APPLE_ARTIFACT }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Inspect Apple candidate
+        working-directory: Tools/Python
+        run: |
+          xcodebuild -version || exit 2
+          test -e "$LTA_APPLE_ARTIFACT" || exit 2
+          python3 -B -m qa native-audit "$LTA_APPLE_ARTIFACT" --out ../../out/ci-native/apple.json
+      - name: Upload Apple audit
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: apple-native-audit
+          path: out/ci-native/apple.json
+          if-no-files-found: ignore

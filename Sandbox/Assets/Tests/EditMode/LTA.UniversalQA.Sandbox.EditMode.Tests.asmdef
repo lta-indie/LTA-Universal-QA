@@ -1,0 +1,6 @@
+{
+  "name": "LTA.UniversalQA.Sandbox.EditMode.Tests",
+  "references": ["LTA.UniversalQA.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

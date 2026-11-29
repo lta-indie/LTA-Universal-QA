@@ -1,0 +1,24 @@
+{
+  "profiles": [
+    {"name":"Android Go compact phone","width":320,"height":640,"coverage":"Synthetic layout and small-screen exercise"},
+    {"name":"Android phone portrait","width":360,"height":800,"top":24,"bottom":24,"coverage":"Synthetic phone and non-GMS layout"},
+    {"name":"Android tablet window","width":768,"height":1024,"coverage":"Synthetic resizable window"},
+    {"name":"Android fold / flip cover","width":360,"height":600,"top":24,"bottom":24,"coverage":"Synthetic compact cover layout"},
+    {"name":"Android flip tabletop","width":480,"height":880,"hinges":[{"name":"Horizontal fold","x":0,"y":430,"width":480,"height":20}],"coverage":"Synthetic tabletop layout"},
+    {"name":"Android fold unfolded","width":840,"height":720,"hinges":[{"name":"Center fold","x":410,"y":0,"width":20,"height":720}],"coverage":"Synthetic unfolded layout"},
+    {"name":"Android tri-fold / multi-fold unfolded","width":1200,"height":800,"hinges":[{"name":"Left fold","x":392,"y":0,"width":16,"height":800},{"name":"Right fold","x":792,"y":0,"width":16,"height":800}],"coverage":"Synthetic three-panel layout"},
+    {"name":"Android rollable compact","width":360,"height":800,"coverage":"Synthetic contracted layout"},
+    {"name":"Android rollable expanded","width":640,"height":800,"coverage":"Synthetic expanded layout"},
+    {"name":"Android dual screen","width":1080,"height":720,"hinges":[{"name":"Display gap","x":520,"y":0,"width":40,"height":720}],"coverage":"Synthetic independent display gap"},
+    {"name":"Android handheld landscape","width":960,"height":540,"coverage":"Synthetic handheld layout"},
+    {"name":"Android TV / TV Box","width":1920,"height":1080,"left":96,"top":54,"right":96,"bottom":54,"coverage":"Synthetic television overscan layout"},
+    {"name":"Wear OS compact overlay","width":192,"height":192,"left":28,"top":28,"right":28,"bottom":28,"coverage":"Synthetic rectangular interior layout"},
+    {"name":"Android XR flat panel","width":1280,"height":720,"coverage":"Synthetic flat panel layout"},
+    {"name":"Chromebook window","width":1024,"height":640,"coverage":"Synthetic ChromeOS window layout"},
+    {"name":"Google Play Games on PC window","width":1280,"height":720,"coverage":"Synthetic Windows window layout"},
+    {"name":"iPhone compact portrait","width":375,"height":667,"coverage":"Synthetic compact layout"},
+    {"name":"iPhone Dynamic Island exercise","width":390,"height":844,"top":60,"bottom":34,"coverage":"Synthetic safe-area layout with a top inset"},
+    {"name":"iPhone Duo outer display exercise","width":375,"height":812,"top":56,"bottom":34,"coverage":"Synthetic hypothetical outer posture"},
+    {"name":"iPhone Duo inner display exercise","width":800,"height":960,"top":56,"bottom":34,"coverage":"Synthetic hypothetical inner posture"}
+  ]
+}

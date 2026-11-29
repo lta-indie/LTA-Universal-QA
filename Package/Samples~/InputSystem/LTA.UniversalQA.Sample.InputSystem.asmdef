@@ -1,0 +1,1 @@
+{"name":"LTA.UniversalQA.Sample.InputSystem","references":["LTA.UniversalQA.Runtime","Unity.InputSystem"],"defineConstraints":["LTA_QA_RUNTIME","ENABLE_INPUT_SYSTEM"],"autoReferenced":false}

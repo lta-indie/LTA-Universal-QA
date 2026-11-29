@@ -1,0 +1,17 @@
+{
+  "name": "com.lta.universal-qa",
+  "displayName": "LTA Universal QA",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "description": "Editor diagnostics, isolated QA runtime, and release checks for Unity projects.",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0",
+    "com.unity.test-framework": "1.6.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.screencapture": "1.0.0"
+  },
+  "samples": [
+    {"displayName": "QA setup guide", "description": "Example viewport profiles and fixture workflow.", "path": "Samples~/QASetup"},
+    {"displayName": "Input System observer", "description": "Optional QA bridge for projects using Unity Input System.", "path": "Samples~/InputSystem"}
+  ]
+}

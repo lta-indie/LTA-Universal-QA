@@ -1,0 +1,5 @@
+# Ads compatibility
+
+The Dashboard inventories registered packages and known legacy asset folders. It reports SDK presence and safe version strings. The trace validator accepts a Sandbox provider with test mode enabled and checks fallback, missing completion and repeated or premature reward grants. Sandbox tests supplied deterministic callback sequences without initializing an advertising SDK. [Phase 18 Unity results](../out/phase18/final-check/report.json)
+
+Actual SDK and adapter initialization, test ad loading and display, official distribution support, native startup and production monetization each require their own evidence. Their current status for a target application is `NOT_VERIFIED`. Real network failures, the complete format/device matrix and Remove Ads restoration and expiration are open. [AppLovin test mode](https://support.applovin.com/en/max/unity/testing-networks/test-mode) · [AdMob test ads](https://developers.google.com/admob/unity/test-ads) · [LevelPlay integration](https://docs.unity.com/en-us/grow/levelplay/sdk/unity/package-integration)

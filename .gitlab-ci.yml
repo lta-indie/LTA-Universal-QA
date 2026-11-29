@@ -1,0 +1,53 @@
+stages:
+  - verify
+
+windows-sandbox:
+  stage: verify
+  tags:
+    - windows
+    - lta-unity
+  rules:
+    - if: $CI_COMMIT_REF_PROTECTED == "true"
+      when: manual
+  script:
+    - ./Tools/CI/Invoke-Sandbox.ps1 -Output "out/ci/$env:CI_JOB_ID"
+  artifacts:
+    when: always
+    expire_in: 14 days
+    reports:
+      junit: out/ci/$CI_JOB_ID/junit.xml
+    paths:
+      - out/ci/$CI_JOB_ID/report.json
+      - out/ci/$CI_JOB_ID/junit.xml
+      - out/ci/$CI_JOB_ID/source-manifest.json
+      - out/ci/$CI_JOB_ID/*/results.xml
+      - out/ci/$CI_JOB_ID/playmode-d3d11/visual/
+
+android-artifact:
+  stage: verify
+  tags: [windows, lta-unity]
+  rules:
+    - if: $CI_COMMIT_REF_PROTECTED == "true" && $LTA_ANDROID_ARTIFACT
+      when: manual
+  script:
+    - Set-Location Tools/Python
+    - if (-not (Test-Path -LiteralPath $env:LTA_ANDROID_ARTIFACT -PathType Leaf)) { exit 2 }
+    - py -3.11 -B -m qa native-audit $env:LTA_ANDROID_ARTIFACT --sdk $env:LTA_ANDROID_SDK --require-abi arm64-v8a --out ../../out/ci-native/android.json
+  artifacts:
+    when: always
+    paths: [out/ci-native/android.json]
+
+apple-artifact:
+  stage: verify
+  tags: [macos, lta-unity]
+  rules:
+    - if: $CI_COMMIT_REF_PROTECTED == "true" && $LTA_APPLE_ARTIFACT
+      when: manual
+  script:
+    - xcodebuild -version || exit 2
+    - test -e "$LTA_APPLE_ARTIFACT" || exit 2
+    - cd Tools/Python
+    - python3 -B -m qa native-audit "$LTA_APPLE_ARTIFACT" --out ../../out/ci-native/apple.json
+  artifacts:
+    when: always
+    paths: [out/ci-native/apple.json]

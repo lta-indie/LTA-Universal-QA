@@ -1,0 +1,1 @@
+{"name":"LTA.UniversalQA.EditMode.Tests","rootNamespace":"LTA.UniversalQA","includePlatforms":["Editor"],"references":["LTA.UniversalQA.Editor","UnityEngine.UI","Unity.TextMeshPro"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

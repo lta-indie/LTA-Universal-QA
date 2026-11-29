@@ -1,0 +1,36 @@
+{
+  "project": "LTA Universal QA · offline demo",
+  "builds": {
+    "Release": {
+      "release": true,
+      "suites": ["ios", "ipados"],
+      "xcode_target": "Unity-iPhone",
+      "artifact": "../out/production.ipa",
+      "required_members": ["PrivacyInfo.xcprivacy"]
+    }
+  },
+  "suites": {
+    "ios": {
+      "minimums": {"project": "16.0", "third_party_sdk": "16.0"},
+      "latest_supported": "18.0",
+      "intermediate": ["17.0"],
+      "required_physical_models": ["A3473"],
+      "tests": ["smoke", "display:safe-area", "native:storekit", "hardware:thermal", "release:fresh-install", "release:update", "release:save-migration", "release:testflight", "release:store-settings"]
+    },
+    "ipados": {
+      "minimums": {"project": "16.0"},
+      "latest_supported": "18.0",
+      "tests": ["smoke", "display:multitasking", "display:window-resize"]
+    }
+  },
+  "destinations": [
+    {"suite":"ios","device":"fixture-ios-minimum","os":"iOS","version":"16.0","kind":"fixture","channel":"stable"},
+    {"suite":"ios","device":"planned-ios-latest","os":"iOS","version":"18.0","kind":"simulator","channel":"stable"},
+    {"suite":"ios","device":"planned-ios-beta","os":"iOS","version":"19.0","kind":"simulator","channel":"beta"},
+    {"suite":"ios","device":"planned-physical-01","os":"iOS","version":"18.0","kind":"physical","channel":"stable"},
+    {"suite":"ipados","device":"planned-ipados-latest","os":"iPadOS","version":"18.0","kind":"simulator","channel":"stable"}
+  ],
+  "release_gate": {
+    "native_checks": ["qa-content-exclusion", "il2cpp-aot", "managed-stripping", "metal-shaders", "entitlement-policy", "provisioning-policy", "store-distribution"]
+  }
+}

@@ -1,0 +1,5062 @@
+{
+  "devices": [
+    {
+      "id": "iphone-duo-a3447",
+      "name": "iPhone Duo",
+      "family": "iPhone Duo",
+      "os": "iOS",
+      "identifiers": [
+        "A3447",
+        "A3719",
+        "A3721",
+        "A3720"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2026,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/148588",
+      "display": {
+        "outer": {
+          "diagonal_inches": 5.4
+        },
+        "inner": {
+          "diagonal_inches": 7.6
+        }
+      }
+    },
+    {
+      "id": "iphone-18-pro-max-a3473",
+      "name": "iPhone 18 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A3473",
+        "A3716",
+        "A3718",
+        "A3717"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2026,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/en-us/148591",
+      "display": {
+        "diagonal_inches": 6.9
+      }
+    },
+    {
+      "id": "iphone-18-pro-a3472",
+      "name": "iPhone 18 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A3472",
+        "A3713",
+        "A3715",
+        "A3714"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2026,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/en-us/148590",
+      "display": {
+        "diagonal_inches": 6.3
+      }
+    },
+    {
+      "id": "iphone-17e-a3575",
+      "name": "iPhone 17e",
+      "family": "iPhone e-series",
+      "os": "iOS",
+      "identifiers": [
+        "A3575",
+        "A3635",
+        "A3634"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2026,
+      "storage_options_documented": "256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/126470"
+    },
+    {
+      "id": "iphone-17-pro-max-a3257",
+      "name": "iPhone 17 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A3257",
+        "A3525",
+        "A3527",
+        "A3526"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2025,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/125091",
+      "display": {
+        "diagonal_inches": 6.9
+      }
+    },
+    {
+      "id": "iphone-17-pro-a3256",
+      "name": "iPhone 17 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A3256",
+        "A3522",
+        "A3524",
+        "A3523"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2025,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/125090",
+      "display": {
+        "diagonal_inches": 6.3
+      }
+    },
+    {
+      "id": "iphone-17-a3258",
+      "name": "iPhone 17",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A3258",
+        "A3519",
+        "A3521",
+        "A3520"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2025,
+      "storage_options_documented": "256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/125089",
+      "display": {
+        "diagonal_inches": 6.3
+      }
+    },
+    {
+      "id": "iphone-air-a3260",
+      "name": "iPhone Air",
+      "family": "iPhone Air",
+      "os": "iOS",
+      "identifiers": [
+        "A3260",
+        "A3516",
+        "A3518",
+        "A3517"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2025,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/125092",
+      "display": {
+        "diagonal_inches": 6.5
+      }
+    },
+    {
+      "id": "iphone-16e-a3212",
+      "name": "iPhone 16e",
+      "family": "iPhone e-series",
+      "os": "iOS",
+      "identifiers": [
+        "A3212",
+        "A3408",
+        "A3410",
+        "A3409"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2025,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/122208"
+    },
+    {
+      "id": "iphone-16-pro-max-a3084",
+      "name": "iPhone 16 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A3084",
+        "A3295",
+        "A3297",
+        "A3296"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2024,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/121032",
+      "display": {
+        "diagonal_inches": 6.9
+      }
+    },
+    {
+      "id": "iphone-16-pro-a3083",
+      "name": "iPhone 16 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A3083",
+        "A3292",
+        "A3294",
+        "A3293"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2024,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/121031",
+      "display": {
+        "diagonal_inches": 6.3
+      }
+    },
+    {
+      "id": "iphone-16-plus-a3082",
+      "name": "iPhone 16 Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A3082",
+        "A3289",
+        "A3291",
+        "A3290"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2024,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/121030",
+      "display": {
+        "diagonal_inches": 6.7
+      }
+    },
+    {
+      "id": "iphone-16-a3081",
+      "name": "iPhone 16",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A3081",
+        "A3286",
+        "A3288",
+        "A3287"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2024,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/121029",
+      "display": {
+        "diagonal_inches": 6.1
+      }
+    },
+    {
+      "id": "iphone-15-pro-max-a2849",
+      "name": "iPhone 15 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A2849",
+        "A3105",
+        "A3108",
+        "A3106"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2023,
+      "storage_options_documented": "256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP904"
+    },
+    {
+      "id": "iphone-15-pro-a2848",
+      "name": "iPhone 15 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A2848",
+        "A3101",
+        "A3104",
+        "A3102"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2023,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP903"
+    },
+    {
+      "id": "iphone-15-plus-a2847",
+      "name": "iPhone 15 Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A2847",
+        "A3093",
+        "A3096",
+        "A3094"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2023,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP902"
+    },
+    {
+      "id": "iphone-15-a2846",
+      "name": "iPhone 15",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A2846",
+        "A3089",
+        "A3092",
+        "A3090"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2023,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP901"
+    },
+    {
+      "id": "iphone-14-pro-max-a2651",
+      "name": "iPhone 14 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A2651",
+        "A2893",
+        "A2896",
+        "A2895",
+        "A2894"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2022,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP876"
+    },
+    {
+      "id": "iphone-14-pro-a2650",
+      "name": "iPhone 14 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A2650",
+        "A2889",
+        "A2892",
+        "A2891",
+        "A2890"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2022,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP875"
+    },
+    {
+      "id": "iphone-14-plus-a2632",
+      "name": "iPhone 14 Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A2632",
+        "A2885",
+        "A2888",
+        "A2887",
+        "A2886"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2022,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP874"
+    },
+    {
+      "id": "iphone-14-a2649",
+      "name": "iPhone 14",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A2649",
+        "A2881",
+        "A2884",
+        "A2883",
+        "A2882"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2022,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP873"
+    },
+    {
+      "id": "iphone-se-3rd-generation-a2595",
+      "name": "iPhone SE (3rd generation)",
+      "family": "iPhone SE",
+      "os": "iOS",
+      "identifiers": [
+        "A2595",
+        "A2782",
+        "A2784",
+        "A2785",
+        "A2783"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2022,
+      "storage_options_documented": "64 GB, 128 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP867"
+    },
+    {
+      "id": "iphone-13-pro-max-a2484",
+      "name": "iPhone 13 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A2484",
+        "A2641",
+        "A2644",
+        "A2645",
+        "A2643"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2021,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP848"
+    },
+    {
+      "id": "iphone-13-pro-a2483",
+      "name": "iPhone 13 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A2483",
+        "A2636",
+        "A2639",
+        "A2640",
+        "A2638"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2021,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP852"
+    },
+    {
+      "id": "iphone-13-a2482",
+      "name": "iPhone 13",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A2482",
+        "A2631",
+        "A2634",
+        "A2635",
+        "A2633"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2021,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP851"
+    },
+    {
+      "id": "iphone-13-mini-a2481",
+      "name": "iPhone 13 mini",
+      "family": "iPhone Mini",
+      "os": "iOS",
+      "identifiers": [
+        "A2481",
+        "A2626",
+        "A2629",
+        "A2630",
+        "A2628"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2021,
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP847"
+    },
+    {
+      "id": "iphone-12-pro-max-a2342",
+      "name": "iPhone 12 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A2342",
+        "A2410",
+        "A2412",
+        "A2411"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2020,
+      "storage_options_documented": "128, 256, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP832"
+    },
+    {
+      "id": "iphone-12-pro-a2341",
+      "name": "iPhone 12 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A2341",
+        "A2406",
+        "A2408",
+        "A2407"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2020,
+      "storage_options_documented": "128, 256, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP831"
+    },
+    {
+      "id": "iphone-12-a2172",
+      "name": "iPhone 12",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A2172",
+        "A2402",
+        "A2404",
+        "A2403"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2020,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP830"
+    },
+    {
+      "id": "iphone-12-mini-a2176",
+      "name": "iPhone 12 mini",
+      "family": "iPhone Mini",
+      "os": "iOS",
+      "identifiers": [
+        "A2176",
+        "A2398",
+        "A2400",
+        "A2399"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2020,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP829"
+    },
+    {
+      "id": "iphone-se-2nd-generation-a2275",
+      "name": "iPhone SE (2nd generation)",
+      "family": "iPhone SE",
+      "os": "iOS",
+      "identifiers": [
+        "A2275",
+        "A2298",
+        "A2296"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2020,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP820"
+    },
+    {
+      "id": "iphone-11-pro-a2160",
+      "name": "iPhone 11 Pro",
+      "family": "iPhone Pro",
+      "os": "iOS",
+      "identifiers": [
+        "A2160",
+        "A2217",
+        "A2215"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2019,
+      "storage_options_documented": "64, 256, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP805"
+    },
+    {
+      "id": "iphone-11-pro-max-a2161",
+      "name": "iPhone 11 Pro Max",
+      "family": "iPhone Pro Max",
+      "os": "iOS",
+      "identifiers": [
+        "A2161",
+        "A2220",
+        "A2218"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2019,
+      "storage_options_documented": "64, 256, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP806"
+    },
+    {
+      "id": "iphone-11-a2111",
+      "name": "iPhone 11",
+      "family": "iPhone Standard",
+      "os": "iOS",
+      "identifiers": [
+        "A2111",
+        "A2223",
+        "A2221"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2019,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP804"
+    },
+    {
+      "id": "iphone-xs-a1920",
+      "name": "iPhone XS",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1920",
+        "A2097",
+        "A2098",
+        "A2099",
+        "A2100"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2018,
+      "storage_options_documented": "64, 256, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP779"
+    },
+    {
+      "id": "iphone-xs-max-a1921",
+      "name": "iPhone XS Max",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1921",
+        "A2101",
+        "A2102",
+        "A2103",
+        "A2104"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2018,
+      "storage_options_documented": "64, 256, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP780"
+    },
+    {
+      "id": "iphone-xr-a1984",
+      "name": "iPhone XR",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1984",
+        "A2105",
+        "A2106",
+        "A2107",
+        "A2108"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2018,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP781"
+    },
+    {
+      "id": "iphone-x-a1865",
+      "name": "iPhone X",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1865",
+        "A1901",
+        "A1902"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2017,
+      "storage_options_documented": "64, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP770"
+    },
+    {
+      "id": "iphone-8-a1863",
+      "name": "iPhone 8",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1863",
+        "A1905",
+        "A1906"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2017,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP767"
+    },
+    {
+      "id": "iphone-8-plus-a1864",
+      "name": "iPhone 8 Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A1864",
+        "A1897",
+        "A1898"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2017,
+      "storage_options_documented": "64, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP768"
+    },
+    {
+      "id": "iphone-7-a1660",
+      "name": "iPhone 7",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1660",
+        "A1778",
+        "A1779"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2016,
+      "storage_options_documented": "32, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP743"
+    },
+    {
+      "id": "iphone-7-plus-a1661",
+      "name": "iPhone 7 Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A1661",
+        "A1784",
+        "A1785"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2016,
+      "storage_options_documented": "32, 128, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP744"
+    },
+    {
+      "id": "iphone-se-1st-generation-a1723",
+      "name": "iPhone SE (1st generation)",
+      "family": "iPhone SE",
+      "os": "iOS",
+      "identifiers": [
+        "A1723",
+        "A1662",
+        "A1724"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2016,
+      "storage_options_documented": "16, 32, 64, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP738"
+    },
+    {
+      "id": "iphone-6s-a1633",
+      "name": "iPhone 6s",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1633",
+        "A1688",
+        "A1700"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2015,
+      "storage_options_documented": "16, 32, 64, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP726"
+    },
+    {
+      "id": "iphone-6s-plus-a1634",
+      "name": "iPhone 6s Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A1634",
+        "A1687",
+        "A1699"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2015,
+      "storage_options_documented": "16, 32, 64, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP727"
+    },
+    {
+      "id": "iphone-6-a1549",
+      "name": "iPhone 6",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1549",
+        "A1586",
+        "A1589"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2014,
+      "storage_options_documented": "16, 32, 64, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP705"
+    },
+    {
+      "id": "iphone-6-plus-a1522",
+      "name": "iPhone 6 Plus",
+      "family": "iPhone Plus",
+      "os": "iOS",
+      "identifiers": [
+        "A1522",
+        "A1524",
+        "A1593"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2014,
+      "storage_options_documented": "16, 64, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP706"
+    },
+    {
+      "id": "iphone-5s-a1453",
+      "name": "iPhone 5s",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1453",
+        "A1457",
+        "A1518",
+        "A1528",
+        "A1530",
+        "A1533"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2013,
+      "storage_options_documented": "16, 32, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP685"
+    },
+    {
+      "id": "iphone-5c-a1456",
+      "name": "iPhone 5c",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1456",
+        "A1507",
+        "A1516",
+        "A1529",
+        "A1532"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2013,
+      "storage_options_documented": "8, 16, 32 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP684"
+    },
+    {
+      "id": "iphone-5-a1428",
+      "name": "iPhone 5",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1428",
+        "A1429",
+        "A1442"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2012,
+      "storage_options_documented": "16, 32, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP655"
+    },
+    {
+      "id": "iphone-4s-a1431",
+      "name": "iPhone 4s",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1431",
+        "A1387"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2011,
+      "storage_options_documented": "8, 16, 32, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP643"
+    },
+    {
+      "id": "iphone-4-a1349",
+      "name": "iPhone 4",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1349",
+        "A1332"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2010,
+      "storage_options_documented": "8, 16, 32 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP587"
+    },
+    {
+      "id": "iphone-3gs-a1325",
+      "name": "iPhone 3GS",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1325",
+        "A1303"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2009,
+      "storage_options_documented": "8, 16, 32 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP565"
+    },
+    {
+      "id": "iphone-3g-a1324",
+      "name": "iPhone 3G",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1324",
+        "A1241"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2008,
+      "storage_options_documented": "8, 16 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP495"
+    },
+    {
+      "id": "iphone-a1203",
+      "name": "iPhone",
+      "family": "Legacy iPhone",
+      "os": "iOS",
+      "identifiers": [
+        "A1203",
+        "A1902",
+        "A1906",
+        "A1898",
+        "A1779",
+        "A1785"
+      ],
+      "source": "https://support.apple.com/en-us/108044",
+      "introduced": 2007,
+      "storage_options_documented": "4, 8, 16 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP2"
+    },
+    {
+      "id": "ipad-pro-13-inch-m5-a3360",
+      "name": "iPad Pro 13-inch (M5)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3360",
+        "A3361",
+        "A3362"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M5",
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/125407",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "ipad-pro-11-inch-m5-a3357",
+      "name": "iPad Pro 11-inch (M5)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3357",
+        "A3358",
+        "A3359"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M5",
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/125406",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-pro-13-inch-m4-a2925",
+      "name": "iPad Pro 13-inch (M4)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2925",
+        "A2926",
+        "A3007"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M4",
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/119891",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "ipad-pro-11-inch-m4-a2836",
+      "name": "iPad Pro 11-inch (M4)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2836",
+        "A2837",
+        "A3006"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M4",
+      "storage_options_documented": "256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/119892",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-pro-12-9-inch-6th-generation-a2436",
+      "name": "iPad Pro 12.9-inch (6th generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2436",
+        "A2437",
+        "A2764",
+        "A2766"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP883",
+      "display": {
+        "diagonal_inches": 12.9
+      }
+    },
+    {
+      "id": "ipad-pro-11-inch-4th-generation-a2759",
+      "name": "iPad Pro 11-inch (4th generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2759",
+        "A2761",
+        "A2435",
+        "A2762"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP882",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-pro-12-9-inch-5th-generation-a2378",
+      "name": "iPad Pro 12.9-inch (5th generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2378",
+        "A2461",
+        "A2379",
+        "A2462"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP844",
+      "display": {
+        "diagonal_inches": 12.9
+      }
+    },
+    {
+      "id": "ipad-pro-11-inch-3rd-generation-a2377",
+      "name": "iPad Pro 11-inch (3rd generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2377",
+        "A2459",
+        "A2301",
+        "A2460"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB, 2 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP843",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-pro-12-9-inch-4th-generation-a2229",
+      "name": "iPad Pro 12.9-inch (4th generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2229",
+        "A2069",
+        "A2232",
+        "A2233"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP815",
+      "display": {
+        "diagonal_inches": 12.9
+      }
+    },
+    {
+      "id": "ipad-pro-11-inch-2nd-generation-a2228",
+      "name": "iPad Pro 11-inch (2nd generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2228",
+        "A2068",
+        "A2230",
+        "A2231"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP814",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-pro-12-9-inch-3rd-generation-a1876",
+      "name": "iPad Pro 12.9-inch (3rd generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1876",
+        "A2014",
+        "A1895",
+        "A1983"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP785",
+      "display": {
+        "diagonal_inches": 12.9
+      }
+    },
+    {
+      "id": "ipad-pro-11-inch-a1980",
+      "name": "iPad Pro 11-inch",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1980",
+        "A2013",
+        "A1934",
+        "A1979"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/kb/SP784",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-pro-12-9-inch-2nd-generation-a1670",
+      "name": "iPad Pro 12.9-inch (2nd generation)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1670",
+        "A1671",
+        "A1821"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP761",
+      "display": {
+        "diagonal_inches": 12.9
+      }
+    },
+    {
+      "id": "ipad-pro-10-5-inch-a1701",
+      "name": "iPad Pro (10.5-inch)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1701",
+        "A1709",
+        "A1852"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP762",
+      "display": {
+        "diagonal_inches": 10.5
+      }
+    },
+    {
+      "id": "ipad-pro-9-7-inch-a1673",
+      "name": "iPad Pro (9.7-inch)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1673",
+        "A1674",
+        "A1675"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "32 GB, 128 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP739",
+      "display": {
+        "diagonal_inches": 9.7
+      }
+    },
+    {
+      "id": "ipad-pro-12-9-inch-a1584",
+      "name": "iPad Pro (12.9-inch)",
+      "family": "iPad Pro",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1584",
+        "A1652"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "32 GB, 128 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP723",
+      "display": {
+        "diagonal_inches": 12.9
+      }
+    },
+    {
+      "id": "ipad-air-13-inch-m4-a3461",
+      "name": "iPad Air 13‑inch (M4)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3461",
+        "A3462",
+        "A3464"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M4",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/126472"
+    },
+    {
+      "id": "ipad-air-11-inch-m4-a3459",
+      "name": "iPad Air 11‑inch (M4)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3459",
+        "A3460",
+        "A3463"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M4",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/126471"
+    },
+    {
+      "id": "ipad-air-13-inch-m3-a3268",
+      "name": "iPad Air 13-inch (M3)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3268",
+        "A3269",
+        "A3271"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M3",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/122242",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "ipad-air-11-inch-m3-a3266",
+      "name": "iPad Air 11-inch (M3)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3266",
+        "A3267",
+        "A3270"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M3",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/122241",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-air-13-inch-m2-a2898",
+      "name": "iPad Air 13-inch (M2)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2898",
+        "A2899",
+        "A2900"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M2",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/119893",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "ipad-air-11-inch-m2-a2902",
+      "name": "iPad Air 11-inch (M2)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2902",
+        "A2903",
+        "A2904"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "soc": "Apple M2",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB, 1 TB",
+      "technical_specs_source": "https://support.apple.com/119894",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "ipad-air-5th-generation-a2588",
+      "name": "iPad Air (5th generation)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2588",
+        "A2589",
+        "A2591"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP866"
+    },
+    {
+      "id": "ipad-air-4th-generation-a2316",
+      "name": "iPad Air (4th generation)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2316",
+        "A2324",
+        "A2325",
+        "A2072"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP828"
+    },
+    {
+      "id": "ipad-air-3rd-generation-a2152",
+      "name": "iPad Air (3rd generation)",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2152",
+        "A2123",
+        "A2153",
+        "A2154"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP787"
+    },
+    {
+      "id": "ipad-air-2-a1566",
+      "name": "iPad Air 2",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1566",
+        "A1567"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP708"
+    },
+    {
+      "id": "ipad-air-a1474",
+      "name": "iPad Air",
+      "family": "iPad Air",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1474",
+        "A1475",
+        "A1476"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP692"
+    },
+    {
+      "id": "ipad-mini-a20-pro-a3595",
+      "name": "iPad mini (A20 Pro)",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3595",
+        "A3596",
+        "A3597"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/149482"
+    },
+    {
+      "id": "ipad-mini-a17-pro-a2993",
+      "name": "iPad mini (A17 Pro)",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2993",
+        "A2995",
+        "A2996"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/121456"
+    },
+    {
+      "id": "ipad-mini-6th-generation-a2567",
+      "name": "iPad mini (6th generation)",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2567",
+        "A2568",
+        "A2569"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP850"
+    },
+    {
+      "id": "ipad-mini-5th-generation-a2133",
+      "name": "iPad mini (5th generation)",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2133",
+        "A2124",
+        "A2126",
+        "A2125"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP788"
+    },
+    {
+      "id": "ipad-mini-4-a1538",
+      "name": "iPad mini 4",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1538",
+        "A1550"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP725"
+    },
+    {
+      "id": "ipad-mini-3-a1599",
+      "name": "iPad mini 3",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1599",
+        "A1600"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 64 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP709"
+    },
+    {
+      "id": "ipad-mini-2-a1489",
+      "name": "iPad mini 2",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1489",
+        "A1490",
+        "A1491"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP693"
+    },
+    {
+      "id": "ipad-mini-a1432",
+      "name": "iPad mini",
+      "family": "iPad mini",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1432",
+        "A1454",
+        "A1455"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP661"
+    },
+    {
+      "id": "ipad-a16-a3354",
+      "name": "iPad (A16)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A3354",
+        "A3355",
+        "A3356"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "128 GB, 256 GB, 512 GB",
+      "technical_specs_source": "https://support.apple.com/122240"
+    },
+    {
+      "id": "ipad-10th-generation-a2696",
+      "name": "iPad (10th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2696",
+        "A2757",
+        "A2777",
+        "A3162"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP884"
+    },
+    {
+      "id": "ipad-9th-generation-a2602",
+      "name": "iPad (9th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2602",
+        "A2604",
+        "A2603",
+        "A2605"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "64 GB, 256 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP849"
+    },
+    {
+      "id": "ipad-8th-generation-a2270",
+      "name": "iPad (8th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2270",
+        "A2428",
+        "A2429",
+        "A2430"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "32 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP822"
+    },
+    {
+      "id": "ipad-7th-generation-a2197",
+      "name": "iPad (7th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A2197",
+        "A2200",
+        "A2198"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "32 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP807"
+    },
+    {
+      "id": "ipad-6th-generation-a1893",
+      "name": "iPad (6th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1893",
+        "A1954"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "32 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP774"
+    },
+    {
+      "id": "ipad-5th-generation-a1822",
+      "name": "iPad (5th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1822",
+        "A1823"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "32 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP751"
+    },
+    {
+      "id": "ipad-4th-generation-a1458",
+      "name": "iPad (4th generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1458",
+        "A1459",
+        "A1460"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB, 128 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP662"
+    },
+    {
+      "id": "ipad-3rd-generation-a1416",
+      "name": "iPad (3rd generation)",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1416",
+        "A1430",
+        "A1403"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP647"
+    },
+    {
+      "id": "ipad-2-a1395",
+      "name": "iPad 2",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1395",
+        "A1396",
+        "A1397"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/sp622"
+    },
+    {
+      "id": "ipad-a1219",
+      "name": "iPad",
+      "family": "iPad",
+      "os": "iPadOS",
+      "identifiers": [
+        "A1219",
+        "A1337"
+      ],
+      "source": "https://support.apple.com/en-us/108043",
+      "storage_options_documented": "16 GB, 32 GB, 64 GB",
+      "technical_specs_source": "https://support.apple.com/kb/SP580"
+    },
+    {
+      "id": "ipod-touch-7th-generation-a2178",
+      "name": "iPod touch (7th generation)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A2178"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "32, 128, 256 GB"
+    },
+    {
+      "id": "ipod-touch-6th-generation-a1574",
+      "name": "iPod touch (6th generation)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1574"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "16, 32, 64, 128 GB"
+    },
+    {
+      "id": "ipod-touch-5th-generation-a1509",
+      "name": "iPod touch (5th generation)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1509",
+        "A1421"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "16, 32, and 64 GB"
+    },
+    {
+      "id": "ipod-touch-5th-generation-16-gb-mid-2013-a1509",
+      "name": "iPod touch (5th generation 16 GB, Mid 2013)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1509"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "16 GB"
+    },
+    {
+      "id": "ipod-touch-4th-generation-a1367",
+      "name": "iPod touch (4th generation)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1367"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "8, 16, 32, and 64 GB"
+    },
+    {
+      "id": "ipod-touch-3rd-generation-a1318",
+      "name": "iPod touch (3rd generation)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1318"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "32 and 64 GB"
+    },
+    {
+      "id": "ipod-touch-2nd-generation-a1288",
+      "name": "iPod touch (2nd generation)",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1288",
+        "A1319"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "8, 16, and 32 GB"
+    },
+    {
+      "id": "ipod-touch-a1213",
+      "name": "iPod touch",
+      "family": "iPod touch",
+      "os": "iOS",
+      "identifiers": [
+        "A1213"
+      ],
+      "source": "https://support.apple.com/en-us/103823",
+      "storage_options_documented": "8, 16, and 32 GB"
+    },
+    {
+      "id": "apple-watch-series-12-gps-a3581",
+      "name": "Apple Watch Series 12 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3581",
+        "A3583",
+        "A3584",
+        "A3585"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-12-gps-cellular-aluminum-a3582",
+      "name": "Apple Watch Series 12 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3582",
+        "A3586",
+        "A3587",
+        "A3588"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-12-gps-cellular-titanium-a3582",
+      "name": "Apple Watch Series 12 (GPS + Cellular) Titanium",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3582",
+        "A3586",
+        "A3587",
+        "A3588"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-12-gps-cellular-ceramic-a3582",
+      "name": "Apple Watch Series 12 (GPS + Cellular) Ceramic",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3582",
+        "A3586",
+        "A3587",
+        "A3588"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-12-herm-s-gps-cellular-a3582",
+      "name": "Apple Watch Series 12 Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3582",
+        "A3586",
+        "A3587",
+        "A3588"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-ultra-4-gps-cellular-a3579",
+      "name": "Apple Watch Ultra 4 (GPS + Cellular)",
+      "family": "Apple Watch Ultra",
+      "os": "watchOS",
+      "identifiers": [
+        "A3579",
+        "A3580"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-ultra-4-herm-s-gps-cellular-a3579",
+      "name": "Apple Watch Ultra 4 Hermès (GPS + Cellular)",
+      "family": "Apple Watch Ultra",
+      "os": "watchOS",
+      "identifiers": [
+        "A3579",
+        "A3580"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-11-gps-a3331",
+      "name": "Apple Watch Series 11 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3331",
+        "A3450",
+        "A3333",
+        "A3451"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-11-gps-cellular-aluminum-a3335",
+      "name": "Apple Watch Series 11 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3335",
+        "A3452",
+        "A3337",
+        "A3453"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-11-gps-cellular-titanium-a3335",
+      "name": "Apple Watch Series 11 (GPS + Cellular) Titanium",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3335",
+        "A3452",
+        "A3337",
+        "A3453"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-series-11-gps-cellular-a3335",
+      "name": "Apple Watch Hermès Series 11 (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3335",
+        "A3452",
+        "A3337",
+        "A3453"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-se-3-gps-a3324",
+      "name": "Apple Watch SE 3 (GPS)",
+      "family": "Apple Watch SE",
+      "os": "watchOS",
+      "identifiers": [
+        "A3324",
+        "A3391",
+        "A3325",
+        "A3392"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-se-3-gps-cellular-a3326",
+      "name": "Apple Watch SE 3 (GPS + Cellular)",
+      "family": "Apple Watch SE",
+      "os": "watchOS",
+      "identifiers": [
+        "A3326",
+        "A3327",
+        "A3328",
+        "A3329"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-ultra-3-gps-cellular-a3281",
+      "name": "Apple Watch Ultra 3 (GPS + Cellular)",
+      "family": "Apple Watch Ultra",
+      "os": "watchOS",
+      "identifiers": [
+        "A3281",
+        "A3282"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-ultra-3-gps-cellular-a3281",
+      "name": "Apple Watch Hermès Ultra 3 (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3281",
+        "A3282"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-10-gps-a2997",
+      "name": "Apple Watch Series 10 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2997",
+        "A2998",
+        "A2999",
+        "A3000"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-10-gps-cellular-aluminum-a3001",
+      "name": "Apple Watch Series 10 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3001",
+        "A3002",
+        "A3003",
+        "A3206"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-10-gps-cellular-titanium-a3001",
+      "name": "Apple Watch Series 10 (GPS + Cellular) Titanium",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3001",
+        "A3002",
+        "A3003",
+        "A3206"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-series-10-gps-cellular-a3001",
+      "name": "Apple Watch Hermès Series 10 (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A3001",
+        "A3002",
+        "A3003",
+        "A3206"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-ultra-2-gps-cellular-a2986",
+      "name": "Apple Watch Ultra 2 (GPS + Cellular)",
+      "family": "Apple Watch Ultra",
+      "os": "watchOS",
+      "identifiers": [
+        "A2986",
+        "A2987"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-ultra-2-gps-cellular-a2986",
+      "name": "Apple Watch Hermès Ultra 2 (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2986",
+        "A2987"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-9-gps-a2978",
+      "name": "Apple Watch Series 9 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2978",
+        "A2980"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-9-gps-cellular-aluminum-a2982",
+      "name": "Apple Watch Series 9 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2982",
+        "A2983",
+        "A2984",
+        "A2985"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-9-gps-cellular-stainless-steel-a2982",
+      "name": "Apple Watch Series 9 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2982",
+        "A2983",
+        "A2984",
+        "A2985"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-9-herm-s-gps-cellular-a2982",
+      "name": "Apple Watch Series 9 Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2982",
+        "A2983",
+        "A2984",
+        "A2985"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-ultra-gps-cellular-a2622",
+      "name": "Apple Watch Ultra (GPS + Cellular)",
+      "family": "Apple Watch Ultra",
+      "os": "watchOS",
+      "identifiers": [
+        "A2622",
+        "A2684",
+        "A2859"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-8-gps-a2770",
+      "name": "Apple Watch Series 8 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2770",
+        "A2771"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-8-gps-cellular-aluminum-a2772",
+      "name": "Apple Watch Series 8 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2772",
+        "A2773",
+        "A2857",
+        "A2774",
+        "A2775",
+        "A2858"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-8-gps-cellular-stainless-steel-a2772",
+      "name": "Apple Watch Series 8 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2772",
+        "A2773",
+        "A2857",
+        "A2774",
+        "A2775",
+        "A2858"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-8-herm-s-gps-cellular-a2772",
+      "name": "Apple Watch Series 8 Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2772",
+        "A2773",
+        "A2857",
+        "A2774",
+        "A2775",
+        "A2858"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-se-2-gps-a2722",
+      "name": "Apple Watch SE 2 (GPS)",
+      "family": "Apple Watch SE",
+      "os": "watchOS",
+      "identifiers": [
+        "A2722",
+        "A2723"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-se-2-gps-cellular-a2726",
+      "name": "Apple Watch SE 2 (GPS + Cellular)",
+      "family": "Apple Watch SE",
+      "os": "watchOS",
+      "identifiers": [
+        "A2726",
+        "A2725",
+        "A2855",
+        "A2727",
+        "A2724",
+        "A2856"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-7-gps-a2473",
+      "name": "Apple Watch Series 7 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2473",
+        "A2474"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-a2473",
+      "name": "Apple Watch Nike (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2473",
+        "A2474"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-7-gps-cellular-aluminum-a2475",
+      "name": "Apple Watch Series 7 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2475",
+        "A2476",
+        "A2477",
+        "A2478"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-cellular-a2475",
+      "name": "Apple Watch Nike (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2475",
+        "A2476",
+        "A2477",
+        "A2478"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-7-gps-cellular-stainless-steel-a2475",
+      "name": "Apple Watch Series 7 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2475",
+        "A2476",
+        "A2477",
+        "A2478"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-gps-cellular-a2475",
+      "name": "Apple Watch Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2475",
+        "A2476",
+        "A2477",
+        "A2478"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-gps-cellular-titanium-a2475",
+      "name": "Apple Watch Edition (GPS + Cellular) Titanium",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2475",
+        "A2476",
+        "A2477",
+        "A2478"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-6-gps-a2291",
+      "name": "Apple Watch Series 6 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2291",
+        "A2292"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-a2291",
+      "name": "Apple Watch Nike (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2291",
+        "A2292"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-6-gps-cellular-aluminum-a2293",
+      "name": "Apple Watch Series 6 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2293",
+        "A2375",
+        "A2294",
+        "A2376"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-cellular-a2293",
+      "name": "Apple Watch Nike (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2293",
+        "A2375",
+        "A2294",
+        "A2376"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-6-gps-cellular-stainless-steel-a2293",
+      "name": "Apple Watch Series 6 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2293",
+        "A2375",
+        "A2294",
+        "A2376"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-gps-cellular-a2293",
+      "name": "Apple Watch Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2293",
+        "A2375",
+        "A2294",
+        "A2376"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-gps-cellular-titanium-a2293",
+      "name": "Apple Watch Edition (GPS + Cellular) Titanium",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2293",
+        "A2375",
+        "A2294",
+        "A2376"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-se-gps-a2351",
+      "name": "Apple Watch SE (GPS)",
+      "family": "Apple Watch SE",
+      "os": "watchOS",
+      "identifiers": [
+        "A2351",
+        "A2352"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-a2351",
+      "name": "Apple Watch Nike (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2351",
+        "A2352"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-se-gps-cellular-aluminum-a2353",
+      "name": "Apple Watch SE (GPS + Cellular) Aluminum",
+      "family": "Apple Watch SE",
+      "os": "watchOS",
+      "identifiers": [
+        "A2353",
+        "A2355",
+        "A2354",
+        "A2356"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-cellular-a2353",
+      "name": "Apple Watch Nike (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2353",
+        "A2355",
+        "A2354",
+        "A2356"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-5-gps-a2092",
+      "name": "Apple Watch Series 5 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2092",
+        "A2093"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-a2092",
+      "name": "Apple Watch Nike (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2092",
+        "A2093"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-5-gps-cellular-aluminum-a2094",
+      "name": "Apple Watch Series 5 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2094",
+        "A2156",
+        "A2095",
+        "A2157"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-cellular-a2094",
+      "name": "Apple Watch Nike (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2094",
+        "A2156",
+        "A2095",
+        "A2157"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-5-gps-cellular-stainless-steel-a2094",
+      "name": "Apple Watch Series 5 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2094",
+        "A2156",
+        "A2095",
+        "A2157"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-gps-cellular-a2094",
+      "name": "Apple Watch Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2094",
+        "A2156",
+        "A2095",
+        "A2157"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-gps-cellular-titanium-a2094",
+      "name": "Apple Watch Edition (GPS + Cellular) Titanium",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2094",
+        "A2156",
+        "A2095",
+        "A2157"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-gps-cellular-ceramic-a2094",
+      "name": "Apple Watch Edition (GPS + Cellular) Ceramic",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A2094",
+        "A2156",
+        "A2095",
+        "A2157"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-4-gps-a1977",
+      "name": "Apple Watch Series 4 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1977",
+        "A1978"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-a1977",
+      "name": "Apple Watch Nike+ (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1977",
+        "A1978"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-4-gps-cellular-aluminum-a1975",
+      "name": "Apple Watch Series 4 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1975",
+        "A2007",
+        "A1976",
+        "A2008"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-cellular-a1975",
+      "name": "Apple Watch Nike+ (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1975",
+        "A2007",
+        "A1976",
+        "A2008"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-4-gps-cellular-stainless-steel-a1975",
+      "name": "Apple Watch Series 4 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1975",
+        "A2007",
+        "A1976",
+        "A2008"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-gps-cellular-a1975",
+      "name": "Apple Watch Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1975",
+        "A2007",
+        "A1976",
+        "A2008"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-3-gps-a1858",
+      "name": "Apple Watch Series 3 (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1858",
+        "A1859"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-a1858",
+      "name": "Apple Watch Nike+ (GPS)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1858",
+        "A1859"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-3-gps-cellular-aluminum-a1860",
+      "name": "Apple Watch Series 3 (GPS + Cellular) Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1860",
+        "A1889",
+        "A1890",
+        "A1861",
+        "A1891",
+        "A1892"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-gps-cellular-a1860",
+      "name": "Apple Watch Nike+ (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1860",
+        "A1889",
+        "A1890",
+        "A1861",
+        "A1891",
+        "A1892"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-3-gps-cellular-stainless-steel-a1860",
+      "name": "Apple Watch Series 3 (GPS + Cellular) Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1860",
+        "A1889",
+        "A1890",
+        "A1861",
+        "A1891",
+        "A1892"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-gps-cellular-a1860",
+      "name": "Apple Watch Hermès (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1860",
+        "A1889",
+        "A1890",
+        "A1861",
+        "A1891",
+        "A1892"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-gps-cellular-a1860",
+      "name": "Apple Watch Edition (GPS + Cellular)",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1860",
+        "A1889",
+        "A1890",
+        "A1861",
+        "A1891",
+        "A1892"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-2-aluminum-a1757",
+      "name": "Apple Watch Series 2 Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1757",
+        "A1758"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-nike-a1757",
+      "name": "Apple Watch Nike+",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1757",
+        "A1758"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-2-stainless-steel-a1757",
+      "name": "Apple Watch Series 2 Stainless Steel",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1757",
+        "A1758"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-a1757",
+      "name": "Apple Watch Hermès",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1757",
+        "A1758"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-a1816",
+      "name": "Apple Watch Edition",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1816",
+        "A1817"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-series-1-aluminum-a1802",
+      "name": "Apple Watch Series 1 Aluminum",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1802",
+        "A1803"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-a1553",
+      "name": "Apple Watch",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1553",
+        "A1554"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-sport-a1553",
+      "name": "Apple Watch Sport",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1553",
+        "A1554"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-herm-s-a1553",
+      "name": "Apple Watch Hermès",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1553",
+        "A1554"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-watch-edition-a1553",
+      "name": "Apple Watch Edition",
+      "family": "Apple Watch",
+      "os": "watchOS",
+      "identifiers": [
+        "A1553",
+        "A1554"
+      ],
+      "source": "https://support.apple.com/en-us/108056"
+    },
+    {
+      "id": "apple-tv-4k-4th-generation-a3593",
+      "name": "Apple TV 4K (4th generation)",
+      "family": "Apple TV 4K",
+      "os": "tvOS",
+      "identifiers": [
+        "A3593"
+      ],
+      "source": "https://support.apple.com/en-us/101605",
+      "introduced": 2026,
+      "storage_options_documented": "128 GB"
+    },
+    {
+      "id": "apple-tv-4k-3rd-generation-wi-fi-ethernet-a2843",
+      "name": "Apple TV 4K (3rd generation) Wi-Fi + Ethernet",
+      "family": "Apple TV 4K",
+      "os": "tvOS",
+      "identifiers": [
+        "A2843",
+        "A2854"
+      ],
+      "source": "https://support.apple.com/en-us/101605",
+      "introduced": 2022,
+      "storage_options_documented": "128 GB",
+      "technical_specs_source": "https://support.apple.com/111839"
+    },
+    {
+      "id": "apple-tv-4k-3rd-generation-wi-fi-a2737",
+      "name": "Apple TV 4K (3rd generation) Wi-Fi",
+      "family": "Apple TV 4K",
+      "os": "tvOS",
+      "identifiers": [
+        "A2737"
+      ],
+      "source": "https://support.apple.com/en-us/101605",
+      "introduced": 2022,
+      "storage_options_documented": "64 GB",
+      "technical_specs_source": "https://support.apple.com/111839"
+    },
+    {
+      "id": "apple-tv-4k-2nd-generation-a2169",
+      "name": "Apple TV 4K (2nd generation)",
+      "family": "Apple TV 4K",
+      "os": "tvOS",
+      "identifiers": [
+        "A2169"
+      ],
+      "source": "https://support.apple.com/en-us/101605",
+      "introduced": 2021,
+      "storage_options_documented": "32 GB or 64 GB",
+      "technical_specs_source": "https://support.apple.com/111922"
+    },
+    {
+      "id": "apple-tv-4k-1st-generation-a1842",
+      "name": "Apple TV 4K (1st generation)",
+      "family": "Apple TV 4K",
+      "os": "tvOS",
+      "identifiers": [
+        "A1842"
+      ],
+      "source": "https://support.apple.com/en-us/101605",
+      "introduced": 2017,
+      "storage_options_documented": "32 GB or 64 GB",
+      "technical_specs_source": "https://support.apple.com/111929"
+    },
+    {
+      "id": "apple-tv-hd-a1625",
+      "name": "Apple TV HD",
+      "family": "Apple TV HD",
+      "os": "tvOS",
+      "identifiers": [
+        "A1625"
+      ],
+      "source": "https://support.apple.com/en-us/101605",
+      "introduced": 2015,
+      "storage_options_documented": "32 GB or 64 GB",
+      "technical_specs_source": "https://support.apple.com/111928"
+    },
+    {
+      "id": "apple-vision-pro-m5-a3416",
+      "name": "Apple Vision Pro (M5)",
+      "family": "Apple Vision Pro",
+      "os": "visionOS",
+      "identifiers": [
+        "A3416"
+      ],
+      "source": "https://support.apple.com/en-us/125375",
+      "introduced": 2025,
+      "soc": "Apple M5",
+      "storage_options_documented": "256GB, 512GB, 1TB",
+      "technical_specs_source": "https://www.apple.com/apple-vision-pro/specs/"
+    },
+    {
+      "id": "apple-vision-pro-m2-a2117",
+      "name": "Apple Vision Pro (M2)",
+      "family": "Apple Vision Pro",
+      "os": "visionOS",
+      "identifiers": [
+        "A2117"
+      ],
+      "source": "https://support.apple.com/en-us/125375",
+      "introduced": 2024,
+      "soc": "Apple M2",
+      "storage_options_documented": "256GB, 512GB, 1TB",
+      "technical_specs_source": "https://support.apple.com/117810"
+    },
+    {
+      "id": "macbook-air-15-inch-m5-mac17-4",
+      "name": "MacBook Air (15-inch, M5)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,4"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "introduced": 2026,
+      "soc": "Apple M5",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/126321",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-m5-mac17-3",
+      "name": "MacBook Air (13-inch, M5)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,3"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "introduced": 2026,
+      "soc": "Apple M5",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/126320",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-15-inch-m4-2025-mac16-13",
+      "name": "MacBook Air (15-inch, M4, 2025)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,13"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M4",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/122210",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-m4-2025-mac16-12",
+      "name": "MacBook Air (13-inch, M4, 2025)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,12"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M4",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/122209",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-15-inch-m3-2024-mac15-13",
+      "name": "MacBook Air (15-inch, M3, 2024)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,13"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M3",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/118552",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-m3-2024-mac15-12",
+      "name": "MacBook Air (13-inch, M3, 2024)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,12"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M3",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/118551",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-15-inch-m2-2023-mac14-15",
+      "name": "MacBook Air (15-inch, M2, 2023)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,15"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M2",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/111346",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-air-m2-2022-mac14-2",
+      "name": "MacBook Air (M2, 2022)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M2",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/111867"
+    },
+    {
+      "id": "macbook-air-m1-2020-macbookair10-1",
+      "name": "MacBook Air (M1, 2020)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir10,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "soc": "Apple M1",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-asia/111883"
+    },
+    {
+      "id": "macbook-air-retina-13-inch-2020-macbookair9-1",
+      "name": "MacBook Air (Retina, 13-inch, 2020)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir9,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-asia/111991",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-retina-13-inch-2019-macbookair8-2",
+      "name": "MacBook Air (Retina, 13-inch, 2019)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir8,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Sonoma",
+      "technical_specs_source": "https://support.apple.com/en-asia/111948",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-retina-13-inch-2018-macbookair8-1",
+      "name": "MacBook Air (Retina, 13-inch, 2018)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir8,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Sonoma",
+      "technical_specs_source": "https://support.apple.com/en-asia/111933",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-2017-macbookair7-2",
+      "name": "MacBook Air (13-inch, 2017)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir7,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-asia/111924",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-early-2015-macbookair7-2",
+      "name": "MacBook Air (13-inch, Early 2015)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir7,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-asia/111956",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-11-inch-early-2015-macbookair7-1",
+      "name": "MacBook Air (11-inch, Early 2015)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir7,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-asia/112441",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-early-2014-macbookair6-2",
+      "name": "MacBook Air (13-inch, Early 2014)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir6,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-asia/111944",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-11-inch-early-2014-macbookair6-1",
+      "name": "MacBook Air (11-inch, Early 2014)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir6,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-asia/112032",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-mid-2013-macbookair6-2",
+      "name": "MacBook Air (13-inch, Mid 2013)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir6,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-asia/111938",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-11-inch-mid-2013-macbookair6-1",
+      "name": "MacBook Air (11-inch, Mid 2013)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir6,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-asia/112437",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-mid-2012-macbookair5-2",
+      "name": "MacBook Air (13-inch, Mid 2012)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir5,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-asia/111966",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-11-inch-mid-2012-macbookair5-1",
+      "name": "MacBook Air (11-inch, Mid 2012)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir5,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-asia/112008",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-mid-2011-macbookair4-2",
+      "name": "MacBook Air (13-inch, Mid 2011)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir4,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-asia/112038",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-11-inch-mid-2011-macbookair4-1",
+      "name": "MacBook Air (11-inch, Mid 2011)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir4,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-asia/112439",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "macbook-air-13-inch-late-2010-macbookair3-2",
+      "name": "MacBook Air (13-inch, Late 2010)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir3,2"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-asia/112585",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-air-11-inch-late-2010-macbookair3-1",
+      "name": "MacBook Air (11-inch, Late 2010)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir3,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-asia/112580",
+      "display": {
+        "diagonal_inches": 11.0
+      }
+    },
+    {
+      "id": "macbook-air-mid-2009-macbookair2-1",
+      "name": "MacBook Air (Mid 2009)",
+      "family": "MacBook Air",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookAir2,1"
+      ],
+      "source": "https://support.apple.com/en-asia/102869",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-asia/112660"
+    },
+    {
+      "id": "macbook-pro-14-inch-m6-mac18-1",
+      "name": "MacBook Pro (14-inch, M6)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac18,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "introduced": 2026,
+      "soc": "Apple M6",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/148300",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-proled-xdr-m5-pro-or-m5-max-mac17-11",
+      "name": "MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,11",
+        "Mac17,13"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "introduced": 2026,
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/148301",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-proled-xdr-m5-pro-or-m5-max-mac17-10",
+      "name": "MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,10",
+        "Mac17,12"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "introduced": 2026,
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/148302",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-m5-pro-or-m5-max-mac17-7",
+      "name": "MacBook Pro (14-inch, M5 Pro or M5 Max)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,7",
+        "Mac17,9"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "introduced": 2026,
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/126318",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-m5-pro-or-m5-max-mac17-6",
+      "name": "MacBook Pro (16-inch, M5 Pro or M5 Max)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,6",
+        "Mac17,8"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "introduced": 2026,
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/126319",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-m5-mac17-2",
+      "name": "MacBook Pro (14-inch, M5)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "introduced": 2025,
+      "soc": "Apple M5",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/125405",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-2024-mac16-1",
+      "name": "MacBook Pro (14-inch, 2024)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/121552",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-2024-mac16-6",
+      "name": "MacBook Pro (14-inch, 2024)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,6",
+        "Mac16,8"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/121553",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-2024-mac16-7",
+      "name": "MacBook Pro (16-inch, 2024)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,7",
+        "Mac16,5"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/121554",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-nov-2023-mac15-3",
+      "name": "MacBook Pro (14-inch, Nov 2023)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/117735",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-nov-2023-mac15-6",
+      "name": "MacBook Pro (14-inch, Nov 2023)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,6",
+        "Mac15,8",
+        "Mac15,10"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/117736",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-nov-2023-mac15-7",
+      "name": "MacBook Pro (16-inch, Nov 2023)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,7",
+        "Mac15,9",
+        "Mac15,11"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/117737",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-2023-mac14-5",
+      "name": "MacBook Pro (14-inch, 2023)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,5",
+        "Mac14,9"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111340",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-2023-mac14-6",
+      "name": "MacBook Pro (16-inch, 2023)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,6",
+        "Mac14,10"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111838",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-m2-2022-mac14-7",
+      "name": "MacBook Pro (13-inch, M2, 2022)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,7"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "soc": "Apple M2",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111869",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-14-inch-2021-macbookpro18-3",
+      "name": "MacBook Pro (14-inch, 2021)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro18,3",
+        "MacBookPro18,4"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111902",
+      "display": {
+        "diagonal_inches": 14.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-2021-macbookpro18-1",
+      "name": "MacBook Pro (16-inch, 2021)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro18,1",
+        "MacBookPro18,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111901",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-m1-2020-macbookpro17-1",
+      "name": "MacBook Pro (13-inch, M1, 2020)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro17,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "soc": "Apple M1",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111893",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2020-two-thunderbolt-3-ports-macbookpro16-3",
+      "name": "MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro16,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111981",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2020-four-thunderbolt-3-ports-macbookpro16-2",
+      "name": "MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro16,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Tahoe 26",
+      "technical_specs_source": "https://support.apple.com/en-us/111339",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-16-inch-2019-macbookpro16-1",
+      "name": "MacBook Pro (16-inch, 2019)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro16,1",
+        "MacBookPro16,4"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Tahoe 26",
+      "technical_specs_source": "https://support.apple.com/en-us/111932",
+      "display": {
+        "diagonal_inches": 16.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2019-two-thunderbolt-3-ports-macbookpro15-4",
+      "name": "MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro15,4"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111945",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-2019-macbookpro15-1",
+      "name": "MacBook Pro (15-inch, 2019)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro15,1",
+        "MacBookPro15,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111941",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2019-four-thunderbolt-3-ports-macbookpro15-2",
+      "name": "MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro15,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111997",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-2018-macbookpro15-1",
+      "name": "MacBook Pro (15-inch, 2018)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro15,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111949",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2018-four-thunderbolt-3-ports-macbookpro15-2",
+      "name": "MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro15,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111925",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-2017-macbookpro14-3",
+      "name": "MacBook Pro (15-inch, 2017)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro14,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Ventura",
+      "technical_specs_source": "https://support.apple.com/en-us/111947",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2017-four-thunderbolt-3-ports-macbookpro14-2",
+      "name": "MacBook Pro (13-inch, 2017, Four Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro14,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Ventura",
+      "technical_specs_source": "https://support.apple.com/en-us/111972",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2017-two-thunderbolt-3-ports-macbookpro14-1",
+      "name": "MacBook Pro (13-inch, 2017, Two Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro14,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Ventura",
+      "technical_specs_source": "https://support.apple.com/en-us/111951",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-2016-macbookpro13-3",
+      "name": "MacBook Pro (15-inch, 2016)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro13,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/111975",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2016-four-thunderbolt-3-ports-macbookpro13-2",
+      "name": "MacBook Pro (13-inch, 2016, Four Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro13,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/112003",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-2016-two-thunderbolt-3-ports-macbookpro13-1",
+      "name": "MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro13,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/111999",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-15-inch-mid-2015-macbookpro11-4",
+      "name": "MacBook Pro (Retina, 15-inch, Mid 2015)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro11,4",
+        "MacBookPro11,5"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/111955",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-13-inch-early-2015-macbookpro12-1",
+      "name": "MacBook Pro (Retina, 13-inch, Early 2015)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro12,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/111959",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-15-inch-mid-2014-macbookpro11-2",
+      "name": "MacBook Pro (Retina, 15-inch, Mid 2014)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro11,2",
+        "MacBookPro11,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/111935",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-13-inch-mid-2014-macbookpro11-1",
+      "name": "MacBook Pro (Retina, 13-inch, Mid 2014)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro11,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/111942",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-15-inch-late-2013-macbookpro11-2",
+      "name": "MacBook Pro (Retina, 15-inch, Late 2013)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro11,2",
+        "MacBookPro11,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/111971",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-13-inch-late-2013-macbookpro11-1",
+      "name": "MacBook Pro (Retina, 13-inch, Late 2013)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro11,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/111946",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-15-inch-early-2013-macbookpro10-1",
+      "name": "MacBook Pro (Retina, 15-inch, Early 2013)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro10,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/118465",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-13-inch-early-2013-macbookpro10-2",
+      "name": "MacBook Pro (Retina, 13-inch, Early 2013)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro10,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/118466",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-13-inch-late-2012-macbookpro10-2",
+      "name": "MacBook Pro (Retina, 13-inch, Late 2012)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro10,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/118463",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-retina-15-inch-mid-2012-macbookpro10-1",
+      "name": "MacBook Pro (Retina, 15-inch, Mid 2012)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro10,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/112576",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-mid-2012-macbookpro9-1",
+      "name": "MacBook Pro (15-inch, Mid 2012)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro9,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/112568",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-mid-2012-macbookpro9-2",
+      "name": "MacBook Pro (13-inch, Mid 2012)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro9,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/111958",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-17-inch-late-2011-macbookpro8-3",
+      "name": "MacBook Pro (17-inch, Late 2011)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro8,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112418",
+      "display": {
+        "diagonal_inches": 17.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-late-2011-macbookpro8-2",
+      "name": "MacBook Pro (15-inch, Late 2011)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro8,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112586",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-late-2011-macbookpro8-1",
+      "name": "MacBook Pro (13-inch, Late 2011)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro8,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/111341",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-17-inch-early-2011-macbookpro8-3",
+      "name": "MacBook Pro (17-inch, Early 2011)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro8,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112598",
+      "display": {
+        "diagonal_inches": 17.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-early-2011-macbookpro8-2",
+      "name": "MacBook Pro (15-inch, Early 2011)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro8,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112599",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-early-2011-macbookpro8-1",
+      "name": "MacBook Pro (13-inch, Early 2011)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro8,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112600",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-17-inch-mid-2010-macbookpro6-1",
+      "name": "MacBook Pro (17-inch, Mid 2010)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro6,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112606",
+      "display": {
+        "diagonal_inches": 17.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-mid-2010-macbookpro6-2",
+      "name": "MacBook Pro (15-inch, Mid 2010)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro6,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112605",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-mid-2010-macbookpro7-1",
+      "name": "MacBook Pro (13-inch, Mid 2010)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro7,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112604",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-17-inch-mid-2009-macbookpro5-2",
+      "name": "MacBook Pro (17-inch, Mid 2009)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro5,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112473",
+      "display": {
+        "diagonal_inches": 17.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-mid-2009-macbookpro5-3",
+      "name": "MacBook Pro (15-inch, Mid 2009)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro5,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112624",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-2-53ghz-mid-2009-macbookpro5-3",
+      "name": "MacBook Pro (15-inch, 2.53GHz, Mid 2009)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro5,3"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112624",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-13-inch-mid-2009-macbookpro5-5",
+      "name": "MacBook Pro (13-inch, Mid 2009)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro5,5"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112474",
+      "display": {
+        "diagonal_inches": 13.0
+      }
+    },
+    {
+      "id": "macbook-pro-17-inch-early-2009-macbookpro5-2",
+      "name": "MacBook Pro (17-inch, Early 2009)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro5,2"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112526",
+      "display": {
+        "diagonal_inches": 17.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-late-2008-macbookpro5-1",
+      "name": "MacBook Pro (15-inch, Late 2008)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro5,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "macbook-pro-17-inch-early-2008-macbookpro4-1",
+      "name": "MacBook Pro (17-inch, Early 2008)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro4,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "display": {
+        "diagonal_inches": 17.0
+      }
+    },
+    {
+      "id": "macbook-pro-15-inch-early-2008-macbookpro4-1",
+      "name": "MacBook Pro (15-inch, Early 2008)",
+      "family": "MacBook Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacBookPro4,1"
+      ],
+      "source": "https://support.apple.com/en-us/108052",
+      "latest_os_documented": "OS X El Capitan",
+      "display": {
+        "diagonal_inches": 15.0
+      }
+    },
+    {
+      "id": "mac-mini-m6-mac18-5",
+      "name": "Mac mini (M6)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Mac18,5"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "introduced": 2026,
+      "soc": "Apple M6",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/128108"
+    },
+    {
+      "id": "mac-mini-m5-pro-mac17-16",
+      "name": "Mac mini (M5 Pro)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,16"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "introduced": 2026,
+      "soc": "Apple M5 Pro",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/128108"
+    },
+    {
+      "id": "mac-mini-2024-mac16-10",
+      "name": "Mac mini (2024)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,10",
+        "Mac16,11"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/121555"
+    },
+    {
+      "id": "mac-mini-2023-mac14-3",
+      "name": "Mac mini (2023)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,3"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111837"
+    },
+    {
+      "id": "mac-mini-2023-mac14-12",
+      "name": "Mac mini (2023)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,12"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111837"
+    },
+    {
+      "id": "mac-mini-m1-2020-macmini9-1",
+      "name": "Mac mini (M1, 2020)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini9,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "soc": "Apple M1",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111894"
+    },
+    {
+      "id": "mac-mini-2018-macmini8-1",
+      "name": "Mac mini (2018)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini8,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-ie/111912"
+    },
+    {
+      "id": "mac-mini-late-2014-macmini7-1",
+      "name": "Mac mini (Late 2014)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini7,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-ie/111931"
+    },
+    {
+      "id": "mac-mini-late-2012-macmini6-1",
+      "name": "Mac mini (Late 2012)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini6,1",
+        "Macmini6,2"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-ie/111926"
+    },
+    {
+      "id": "mac-mini-mid-2011-macmini5-1",
+      "name": "Mac mini (Mid 2011)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini5,1",
+        "Macmini5,2"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-ie/112007"
+    },
+    {
+      "id": "mac-mini-mid-2010-macmini4-1",
+      "name": "Mac mini (Mid 2010)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini4,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-ie/112588"
+    },
+    {
+      "id": "mac-mini-late-2009-macmini3-1",
+      "name": "Mac mini (Late 2009)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini3,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-ie/112482"
+    },
+    {
+      "id": "mac-mini-early-2009-macmini3-1",
+      "name": "Mac mini (Early 2009)",
+      "family": "Mac mini",
+      "os": "macOS",
+      "identifiers": [
+        "Macmini3,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102852",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-ie/111345"
+    },
+    {
+      "id": "mac-studio-m5-max-mac17-14",
+      "name": "Mac Studio (M5 Max)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,14"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "introduced": 2026,
+      "soc": "Apple M5 Max",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/128107"
+    },
+    {
+      "id": "mac-studio-m5-ultra-mac17-15",
+      "name": "Mac Studio (M5 Ultra)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac17,15"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "introduced": 2026,
+      "soc": "Apple M5 Ultra",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/128107"
+    },
+    {
+      "id": "mac-studio-2025-mac16-9",
+      "name": "Mac Studio (2025)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,9"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "soc": "Apple M4 Max",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/122211"
+    },
+    {
+      "id": "mac-studio-2025-mac15-14",
+      "name": "Mac Studio (2025)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,14"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "soc": "Apple M3 Ultra",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/122211"
+    },
+    {
+      "id": "mac-studio-2023-mac14-13",
+      "name": "Mac Studio (2023)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,13"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "soc": "Apple M2 Max",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111835"
+    },
+    {
+      "id": "mac-studio-2023-mac14-14",
+      "name": "Mac Studio (2023)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,14"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "soc": "Apple M2 Ultra",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111835"
+    },
+    {
+      "id": "mac-studio-2022-mac13-1",
+      "name": "Mac Studio (2022)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac13,1"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "soc": "Apple M1 Max",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111900"
+    },
+    {
+      "id": "mac-studio-2022-mac13-2",
+      "name": "Mac Studio (2022)",
+      "family": "Mac Studio",
+      "os": "macOS",
+      "identifiers": [
+        "Mac13,2"
+      ],
+      "source": "https://support.apple.com/en-ie/102231",
+      "soc": "Apple M1 Ultra",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-ie/111900"
+    },
+    {
+      "id": "mac-pro-2023-mac14-8",
+      "name": "Mac Pro (2023)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,8"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-gb/111343"
+    },
+    {
+      "id": "mac-pro-rack-2023-mac14-8",
+      "name": "Mac Pro (Rack, 2023)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "Mac14,8"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-gb/111343"
+    },
+    {
+      "id": "mac-pro-2019-macpro7-1",
+      "name": "Mac Pro (2019)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro7,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Tahoe 26",
+      "technical_specs_source": "https://support.apple.com/en-gb/118461"
+    },
+    {
+      "id": "mac-pro-rack-2019-macpro7-1",
+      "name": "Mac Pro (Rack, 2019)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro7,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Tahoe 26",
+      "technical_specs_source": "https://support.apple.com/en-gb/111907"
+    },
+    {
+      "id": "mac-pro-late-2013-macpro6-1",
+      "name": "Mac Pro (Late 2013)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro6,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-gb/112025"
+    },
+    {
+      "id": "mac-pro-mid-2012-macpro5-1",
+      "name": "Mac Pro (Mid 2012)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro5,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Mojave*",
+      "technical_specs_source": "https://support.apple.com/en-gb/118464"
+    },
+    {
+      "id": "mac-pro-server-mid-2012-macpro5-1",
+      "name": "Mac Pro Server (Mid 2012)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro5,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Mojave*",
+      "technical_specs_source": "https://support.apple.com/en-gb/118464"
+    },
+    {
+      "id": "mac-pro-mid-2010-macpro5-1",
+      "name": "Mac Pro (Mid 2010)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro5,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Mojave*",
+      "technical_specs_source": "https://support.apple.com/en-gb/112578"
+    },
+    {
+      "id": "mac-pro-server-mid-2010-macpro5-1",
+      "name": "Mac Pro Server (Mid 2010)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro5,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "macOS Mojave*",
+      "technical_specs_source": "https://support.apple.com/en-gb/112578"
+    },
+    {
+      "id": "mac-pro-early-2009-macpro4-1",
+      "name": "Mac Pro (Early 2009)",
+      "family": "Mac Pro",
+      "os": "macOS",
+      "identifiers": [
+        "MacPro4,1"
+      ],
+      "source": "https://support.apple.com/en-gb/102887",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-gb/112590"
+    },
+    {
+      "id": "imac-24-inch-m6-four-ports-mac18-2",
+      "name": "iMac (24-inch, M6, Four ports)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "Mac18,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "introduced": 2026,
+      "soc": "Apple M6",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/148299",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-m6-two-ports-mac18-2",
+      "name": "iMac (24-inch, M6, Two ports)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "Mac18,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "introduced": 2026,
+      "soc": "Apple M6",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/148298",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-2024-four-ports-mac16-3",
+      "name": "iMac (24-inch, 2024, Four ports)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,3"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/121557",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-2024-two-ports-mac16-2",
+      "name": "iMac (24-inch, 2024, Two ports)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "Mac16,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/121556",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-2023-four-ports-mac15-5",
+      "name": "iMac (24-inch, 2023, Four ports)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,5"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/117734",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-2023-two-ports-mac15-4",
+      "name": "iMac (24-inch, 2023, Two ports)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "Mac15,4"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/117733",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-m1-2021-imac21-1",
+      "name": "iMac (24-inch, M1, 2021)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac21,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "soc": "Apple M1",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111895",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-24-inch-m1-2021-imac21-2",
+      "name": "iMac (24-inch, M1, 2021)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac21,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "soc": "Apple M1",
+      "latest_os_documented": "macOS 27 Golden Gate",
+      "technical_specs_source": "https://support.apple.com/en-us/111895",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-retina-5k-27-inch-2020-imac20-1",
+      "name": "iMac (Retina 5K, 27-inch, 2020)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac20,1",
+        "iMac20,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Tahoe 26",
+      "technical_specs_source": "https://support.apple.com/en-us/111913",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-retina-5k-27-inch-2019-imac19-1",
+      "name": "iMac (Retina 5K, 27-inch, 2019)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac19,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111998",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-retina-4k-21-5-inch-2019-imac19-2",
+      "name": "iMac (Retina 4K, 21.5-inch, 2019)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac19,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111963",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-pro-2017-imacpro1-1",
+      "name": "iMac Pro (2017)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMacPro1,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Sequoia",
+      "technical_specs_source": "https://support.apple.com/en-us/111995"
+    },
+    {
+      "id": "imac-retina-5k-27-inch-2017-imac18-3",
+      "name": "iMac (Retina 5K, 27-inch, 2017)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac18,3"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Ventura",
+      "technical_specs_source": "https://support.apple.com/en-us/111969",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-retina-4k-21-5-inch-2017-imac18-2",
+      "name": "iMac (Retina 4K, 21.5-inch, 2017)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac18,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Ventura",
+      "technical_specs_source": "https://support.apple.com/en-us/112026",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-21-5-inch-2017-imac18-1",
+      "name": "iMac (21.5-inch, 2017)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac18,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Ventura",
+      "technical_specs_source": "https://support.apple.com/en-us/111921",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-retina-5k-27-inch-late-2015-imac17-1",
+      "name": "iMac (Retina 5K, 27-inch, Late 2015)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac17,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/112035",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-retina-4k-21-5-inch-late-2015-imac16-2",
+      "name": "iMac (Retina 4K, 21.5-inch, Late 2015)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac16,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/112034",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-21-5-inch-late-2015-imac16-1",
+      "name": "iMac (21.5-inch, Late 2015)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac16,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Monterey",
+      "technical_specs_source": "https://support.apple.com/en-us/112036",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-retina-5k-27-inch-mid-2015-imac15-1",
+      "name": "iMac (Retina 5K, 27-inch, Mid 2015)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac15,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/112434",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-retina-5k-27-inch-late-2014-imac15-1",
+      "name": "iMac (Retina 5K, 27-inch, Late 2014)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac15,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/112436",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-21-5-inch-mid-2014-imac14-4",
+      "name": "iMac (21.5-inch, Mid 2014)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac14,4"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Big Sur",
+      "technical_specs_source": "https://support.apple.com/en-us/112031",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-27-inch-late-2013-imac14-2",
+      "name": "iMac (27-inch, Late 2013)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac14,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/111970",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-21-5-inch-late-2013-imac14-1",
+      "name": "iMac (21.5-inch, Late 2013)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac14,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/111967",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-27-inch-late-2012-imac13-2",
+      "name": "iMac (27-inch, Late 2012)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac13,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/112433",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-21-5-inch-late-2012-imac13-1",
+      "name": "iMac (21.5-inch, Late 2012)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac13,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS Catalina",
+      "technical_specs_source": "https://support.apple.com/en-us/112435",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-27-inch-mid-2011-imac12-2",
+      "name": "iMac (27-inch, Mid 2011)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac12,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112569",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-21-5-inch-mid-2011-imac12-1",
+      "name": "iMac (21.5-inch, Mid 2011)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac12,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/111983",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-27-inch-mid-2010-imac11-3",
+      "name": "iMac (27-inch, Mid 2010)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac11,3"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112566",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-21-5-inch-mid-2010-imac11-2",
+      "name": "iMac (21.5-inch, Mid 2010)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac11,2"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112567",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-27-inch-late-2009-imac10-1",
+      "name": "iMac (27-inch, Late 2009)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac10,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112564",
+      "display": {
+        "diagonal_inches": 27.0
+      }
+    },
+    {
+      "id": "imac-21-5-inch-late-2009-imac10-1",
+      "name": "iMac (21.5-inch, Late 2009)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac10,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "macOS High Sierra",
+      "technical_specs_source": "https://support.apple.com/en-us/112565",
+      "display": {
+        "diagonal_inches": 21.5
+      }
+    },
+    {
+      "id": "imac-24-inch-early-2009-imac9-1",
+      "name": "iMac (24-inch, Early 2009)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac9,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112427",
+      "display": {
+        "diagonal_inches": 24.0
+      }
+    },
+    {
+      "id": "imac-20-inch-early-2009-imac9-1",
+      "name": "iMac (20-inch, Early 2009)",
+      "family": "iMac",
+      "os": "macOS",
+      "identifiers": [
+        "iMac9,1"
+      ],
+      "source": "https://support.apple.com/en-us/108054",
+      "latest_os_documented": "OS X El Capitan",
+      "technical_specs_source": "https://support.apple.com/en-us/112427",
+      "display": {
+        "diagonal_inches": 20.0
+      }
+    }
+  ]
+}

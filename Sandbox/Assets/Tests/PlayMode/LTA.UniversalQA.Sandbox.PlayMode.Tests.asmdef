@@ -1,0 +1,6 @@
+{
+  "name": "LTA.UniversalQA.Sandbox.PlayMode.Tests",
+  "references": ["UnityEngine.UI", "LTA.UniversalQA.Runtime"],
+  "defineConstraints": ["LTA_QA_RUNTIME"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

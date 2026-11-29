@@ -1,0 +1,10 @@
+__pycache__/
+out/
+.venv/
+*.xcresult/
+Sandbox/[Ll]ibrary/
+Sandbox/[Tt]emp/
+Sandbox/[Ll]ogs/
+Sandbox/[Uu]ser[Ss]ettings/
+Sandbox/[Oo]bj/
+Sandbox/MemoryCaptures/

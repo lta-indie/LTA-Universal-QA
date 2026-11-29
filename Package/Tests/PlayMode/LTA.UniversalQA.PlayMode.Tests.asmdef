@@ -1,0 +1,1 @@
+{"name":"LTA.UniversalQA.PlayMode.Tests","rootNamespace":"LTA.UniversalQA","references":["LTA.UniversalQA.Runtime"],"defineConstraints":["LTA_QA_RUNTIME"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}
